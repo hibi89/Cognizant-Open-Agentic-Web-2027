@@ -1,4 +1,14 @@
-# 견적 요청을 정리하는 웹 에이전트
+# Cognizant · 두 사이트가 약속한 100개는 정말 100개일까?
+
+Two websites promise 100 units. Their evidence only accounts for 76 distinct units.
+
+**[현재 설계도 · Working design](docs/BLUEPRINT.md)** · [공통 시험 예제](docs/case-100.json)
+
+2026-12-21 · 설계 단계. 첫 시연 후보와 전환 기준을 문서화했습니다. 최종 출품작은 실험 후 결정합니다.
+
+---
+
+## 초기 비교 후보 · 견적 요청을 정리하는 웹 에이전트
 
 [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) · 개념 초안 · 구현 및 최종 검수 전
 
