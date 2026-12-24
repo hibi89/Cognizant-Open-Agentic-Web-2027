@@ -1,5 +1,16 @@
-# REQUIREMENTS — Cognizant-Open-Agentic-Web-2027
+# 출처 대조 과정 표시 · 인수 조건
 
-Product-specific requirements, SWUs and acceptance conditions: UNASSESSED.
-This is a placeholder, NOT authorization to reduce or invent product scope.
-Before implementation import the approved blueprint and assign REQ IDs, module contracts, dependencies and allowed paths.
+<a id="orbit-scope"></a>
+
+[설계도 v0.2](docs/BLUEPRINT.md) · [합성 주문](docs/case-100.json)
+
+기존 수량 대조 화면에서 출처와 판정이 바뀐 이유를 보여준다. ORBIT의 P03 개념만 참고하며 별도 대시보드는 만들지 않는다. 아래는 추가 범위의 기대 결과다. 구현 및 시험 상태는 NOT_RUN이며 전체 제품 요구사항은 기존 설계도를 함께 따른다.
+
+| ID | 요구사항 | 확인할 결과 |
+|---|---|---|
+| WEB-OBS-1 | 출처 확인 → 식별자 비교 → 판정으로 이어지는 경로를 기존 화면에 표시한다. | A 1~60, B 37~76에서 37~60의 중복 24개와 고유 수량 76개를 출처별로 추적할 수 있다. |
+| WEB-OBS-2 | 같은 식별 체계가 확인된 경우에만 중복을 계산한다. | 비교 근거가 없으면 확인을 보류하며 출처가 누락된 상태에서 이전 수량을 확정값으로 남기지 않는다. |
+| WEB-OBS-3 | C 추가와 기존 청구 정정을 구분한다. | C 73~96 추가 시 고유 96개, C 77~100 추가 시 고유 100개지만 청구 124개다. B를 61~76으로 정정한 뒤에만 청구와 고유 수량이 모두 100개가 된다. 실물 입고는 미확인이다. |
+| WEB-OBS-4 | 최신 판본과 근거를 함께 바꾼다. | 지연된 이전 응답이 최신 화면을 덮지 않는다. 관제 연결 없이 같은 근거와 결과를 확인한다. |
+
+각 시험에 구현 커밋, 입력 판본, 기대값, 관측값과 근거를 남긴다. 합성 재생과 외부 서비스 검증을 따로 기록한다.

@@ -4,7 +4,9 @@ Two websites promise 100 units. Their evidence only accounts for 76 distinct uni
 
 **[현재 설계도 · Working design](docs/BLUEPRINT.md)** · [공통 시험 예제](docs/case-100.json)
 
-2026-12-21 · 설계 단계. 첫 시연 후보와 전환 기준을 문서화했습니다. 최종 출품작은 실험 후 결정합니다.
+2026-12-24 · [출처 대조 과정 표시 · 검증 계획](REQUIREMENTS.md#orbit-scope)
+
+설계 단계. 첫 시연 후보와 전환 기준을 문서화했습니다. 최종 출품작은 실험 후 결정합니다.
 
 ---
 
