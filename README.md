@@ -1,12 +1,22 @@
 # Cognizant · 두 사이트가 약속한 100개는 정말 100개일까?
 
+## 확정 구성 · 2026-12-25
+
+60개와 40개에서 중복 24개를 찾는다. 고유 수량이 100개로 같아도 35번의 공급사 배정이 A에서 B로 바뀌면 두 출처를 추적한다.
+
+**검증 설계** — QE는 공급사 이동과 단일 서명 오류를 교차 시험한다. 별도 ML 판정은 제외한다. ORBIT은 출처별 조회 순서만 관찰한다.
+
+**다음 검증** — 배정 변경과 서명만 틀린 경우를 분리하고, 근거 수집부터 정정 요청서 작성까지 같은 입력의 기준 방식과 비교한다.
+
+[Design](docs/BLUEPRINT.md) · [Portfolio](https://github.com/hibi89/hackathon-command-center-2026/blob/main/projects/SOVIA.md) · [ML protocol](https://github.com/hibi89/IL-LABS-SOVIA/blob/main/docs/ML-ANALYSIS.md)
+
 Two websites promise 100 units. Their evidence only accounts for 76 distinct units.
 
 **[현재 설계도 · Working design](docs/BLUEPRINT.md)** · [공통 시험 예제](docs/case-100.json)
 
 2026-12-24 · [출처 대조 과정 표시 · 검증 계획](REQUIREMENTS.md#orbit-scope)
 
-설계 단계. 첫 시연 후보와 전환 기준을 문서화했습니다. 최종 출품작은 실험 후 결정합니다.
+설계 단계. 첫 시연 후보와 전환 기준을 문서화했습니다. 구성은 확정했고 출품 전 검증은 남아 있습니다.
 
 ---
 
