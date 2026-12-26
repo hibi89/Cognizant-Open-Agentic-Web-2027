@@ -8,7 +8,7 @@
 
 **다음 검증** — 배정 변경과 서명만 틀린 경우를 분리하고, 근거 수집부터 정정 요청서 작성까지 같은 입력의 기준 방식과 비교한다.
 
-[Design](docs/BLUEPRINT.md) · [Portfolio](https://github.com/hibi89/hackathon-command-center-2026/blob/main/projects/SOVIA.md) · [ML protocol](https://github.com/hibi89/IL-LABS-SOVIA/blob/main/docs/ML-ANALYSIS.md)
+[Design](docs/BLUEPRINT.md) · [Portfolio](https://github.com/hibi89/hackathon-command-center-2026/blob/main/projects/SOVIA.md) · [Engine scope](https://github.com/hibi89/IL-LABS-SOVIA/blob/main/docs/ENGINE-SCOPE.md)
 
 Two websites promise 100 units. Their evidence only accounts for 76 distinct units.
 
