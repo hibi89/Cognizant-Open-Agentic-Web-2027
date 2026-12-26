@@ -1,0 +1,82 @@
+{
+  "brand": "Count Once",
+  "networks": [
+    {
+      "name": "order_review",
+      "front_man": "reviewer",
+      "hocon": "./order_review.network.json",
+      "description": "Reconcile synthetic supplier reports. Check signed assignments, coverage and the status of a local receipt. No payment authority.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "How many units are independently accounted for?",
+        "Which ranges are duplicated?",
+        "Was the order processed yet?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://count-once",
+    "model": "count-once-local",
+    "mock": false
+  },
+  "allowed_peers": [
+    "https://raw.githubusercontent.com"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "order_review",
+    "front_man": "reviewer",
+    "available": false,
+    "reason": "Browser demonstration only. No public MCP endpoint."
+  },
+  "theme": {
+    "primary": "#2456e5"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "order_review",
+        "front_man": "reviewer",
+        "aliases": [
+          "order_review",
+          "reviewer"
+        ],
+        "url": "order_review"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": false,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "read_sources",
+      "check_allocation",
+      "get_receipt",
+      "request_evidence",
+      "resolve_ownership",
+      "compare_reports",
+      "count_serials",
+      "draft_recheck"
+    ]
+  }
+}

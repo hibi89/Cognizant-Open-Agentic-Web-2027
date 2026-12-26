@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Count Once | Two desks</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="judge.css"></head>
+<body><main>
+<div class="bar"><a href="proof.html">Supplier check ↗</a><a href="judge.html">← Judge Lab</a><a href="Review.xlsx" download>Download the formula workbook ↓</a></div>
+<h1>Same count. Different claim.</h1><p>Review two sets of five orders. Each desk prepares a draft. Decide which orders need evidence, a correction, or a physical inspection. Nothing is sent.</p>
+<div class="controls"><span id="round">Two desks / 10 decisions</span><button id="start">Start review →</button></div>
+<div class="pair">
+<section><small id="method">01　 /　 FORMULA DESK</small><h2 id="order">Check the ranges</h2><div id="docs"></div><p id="source">Uses the workbook logic in this browser. Three suppliers report consecutive ranges. A and B may overlap. The last range may end short of 100.</p></section>
+<section class="dark"><small id="tag">02　 /　 COUNT ONCE</small><h2 id="suggest">Verify the issuer</h2><p id="draft">The same checks run against signed reports. One file per set has an edit that preserves the total. Only a verified source can settle that question.</p></section></div>
+<section id="choose" hidden><small>YOUR DECISION　 /　 ONE ACTION</small><div class="actions"><button data-action="clear">Inspect delivery</button><button data-action="missing">Request missing IDs</button><button data-action="duplicate">Resolve overlap</button><button data-action="both">Request both</button><button data-action="blocked">Recheck source</button></div><p>One selection saves a local draft and opens the next order. The timer counts from display through selection, including idle time.</p></section>
+<section id="result" hidden><h2>Your results</h2><div id="rows"></div><p>No population estimate. Different orders, prior experience and reading speed affect this run. The timer excludes machine processing.</p><div class="actions"><button id="download">Save local record</button></div></section>
+<details id="bench"><summary>Replay 100 synthetic orders + 25 edited copies</summary>
+<p>Workbook rules and signed checks both build a review draft. Replaying the workbook logic here does not launch Excel. Compare decision accuracy and elapsed machine time separately.</p>
+<button id="all">Run comparison</button><div id="out" aria-live="polite"></div></details>
+<footer>Local only　 /　 Synthetic reports　 /　 No payment authority</footer>
+<script type="module" src="trial.js"></script></main></body></html>

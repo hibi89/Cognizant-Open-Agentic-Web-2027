@@ -1,0 +1,19 @@
+{
+  "brand": "Count Once · Receiving policy",
+  "networks": [
+    {
+      "name": "receiving_policy",
+      "front_man": "receiving",
+      "hocon": "./receiving.network.json",
+      "description": "Choose the next receiving action from a synthetic shortage and repeat count."
+    }
+  ],
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed"
+  },
+  "llm_router": {
+    "base_url": "browser://receiving-default",
+    "mock": false
+  }
+}

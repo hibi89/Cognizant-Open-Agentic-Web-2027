@@ -1,0 +1,1 @@
+export const trusted={"A":{"kty":"OKP","crv":"Ed25519","x":"nP-RMDEoQDOBF309LYbXOSk2znAZcD0y1M6kyhaZgsY"},"B":{"kty":"OKP","crv":"Ed25519","x":"wV_SCnULtnCguZmOpt7AUHocJ_Czwf94y5ehlysF4pY"},"C":{"kty":"OKP","crv":"Ed25519","x":"uPB9ytOEHGDrr7A6rZMeq8uedtRlYKqKCGfEY6ZzUco"}}

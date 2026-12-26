@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Count Once · Evidence challenge</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="judge.css"></head>
+<body><main>
+<div class="bar"><a href="proof.html">Supplier check ↗</a><a href="./">← Count Once</a><a href="trial.html">Try the timed comparison →</a><span>JUDGE LAB　 /　 SYNTHETIC DATA</span></div>
+<h1>Would you clear this lot?</h1>
+<p>100 laptops requested. Make a paperwork call, then challenge it with the same signed reports.</p>
+<div class="controls"><label>Report set <select id="rev" disabled><option>01 · Original</option><option>02 · Additional claims</option><option>03 · Gap filled</option><option>04 · Correction</option></select></label><span id="valid" role="status">Checking signatures…</span></div>
+<div class="pair"><section><small>01　 /　 QUANTITY CHECK</small><div id="tot"></div><div id="lines"></div><div class="actions"><button id="clear" disabled>Ready for review</button><button id="hold" disabled>Hold</button></div><p id="guess">Choose before revealing the serials.</p></section>
+<section class="dark"><small>02　 /　 SERIAL CHECK</small><h2 id="answer">Look beyond the total.</h2><div id="stripe" aria-hidden="true"></div><p id="why">Each mark represents one expected serial. Choose a verdict to reveal gaps and competing claims.</p><div id="owners"></div></section></div>
+<section id="route" hidden><small>03　 /　 LIVE IN THIS BROWSER</small><h2>Ask for evidence</h2>
+<div class="actions" id="chips"><button>Which suppliers both listed serial 037?</button><button>Count the gaps in this lot.</button><button>Is the review paused?</button></div>
+<form><input aria-label="Evidence question" maxlength="120" required value="Which suppliers both listed serial 037?"><button>Trace →</button></form>
+<p id="status" role="status"></p><div id="result"></div></section>
+<details id="study"><summary>Benchmark　 /　 96 lots and 24 questions</summary><div id="metrics"></div><p>Four equally sized synthetic groups. Correct means identifying the exact issue category. A false clear misses a conflict or gap. A complete per-ID spreadsheet ties our result. No human time savings measured.</p>
+<p id="routing"></p><a href="bench.json">Inspect all inputs, scores and misses ↗</a></details>
+<footer>Documents only　 /　 Physical receipt unverified　 /　 No payment authority</footer>
+</main><script type="module" src="judge.js"></script></body></html>

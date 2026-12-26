@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self';style-src 'self';connect-src 'self';object-src 'none';base-uri 'none';form-action 'none'">
+<title>Count Once · Six decisions</title>
+<meta name="description" content="Trace a laptop across three signed synthetic supplier reports. Compare the count, the supplier assignment and the signatures in your browser.">
+<link rel="preload" href="PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="field.css"></head>
+<body data-mode="original" data-stage="ready">
+<a class="skip" href="#case">Skip to review</a>
+<header><nav><a class="brand" href="./proof.html"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 20H7V7h13v3M22 12h3v13H12v-3M11.8 13v6m4.1-7v8m4.2-7v6" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Count Once</a>
+<a class="back" href="proof.html">← Supplier check</a><span class="env"><i></i> Local exercise</span></nav></header>
+<main id="case">
+<section id="welcome">
+ <div class="kicker">PURCHASE REVIEW　 /　 06 ORDERS</div>
+ <h1>Do the agents help <em>you?</em></h1>
+ <p class="lead">Decide which suppliers should be contacted before anyone inspects the laptops.</p>
+ <div class="splitStudy">
+ <article class="specimen"><div class="tag">SAMPLE ONLY　 /　 UNTIMED</div>
+ <div class="stub"><div><small>SUPPLIER</small><strong>R</strong></div><div><small>ORIGINAL</small><strong>01–10</strong></div><div><small>COPY</small><strong>01–10</strong></div></div>
+ <div class="ruling"><strong>Signature mismatch</strong><span>→　Hold for R</span></div><p>The numbers can match even when the signature fails. Contact every supplier with a mismatch. If all three verify, move to physical inspection.</p></article>
+ <article class="how"><h2>Same tools, two workflows</h2>
+ <p><b>Direct</b> shows the checks, the standard recommendation and matching drafts.</p>
+ <p><b>Guided</b> gives the same recommendation with the tool path and the serial’s history.</p>
+ <p>Three orders each, in alternating order. A clock starts on display. No messages are sent.</p>
+ <button type="button" class="primary" id="startTask" disabled>Preparing checks…</button><div role="status" id="failure"></div>
+ </article></div>
+</section>
+<section id="workArea" hidden><div class="measure"><span id="arm"></span><span id="position"></span></div><h1 tabindex="-1" id="orderhead">Review</h1>
+<div class="tagline"><h2 id="askline"></h2><span id="totals"></span></div>
+<div class="rows" id="evidence"></div>
+<div id="guidance" hidden><div id="path"></div><h2 id="suggestion"></h2><div id="reason"></div></div>
+<details id="paperwork"><summary id="letterTitle"></summary><div id="letters"></div></details>
+<fieldset id="pick"><legend>Who needs a new signed report?</legend>
+<div class="options"><button data-pick="inspect">No one · Inspect</button><button data-pick="A">Hold · A</button><button data-pick="B">Hold · B</button><button data-pick="A,B">Hold · A + B</button><button data-pick="A,B,C">Hold · All three</button></div></fieldset>
+<small class="hint">One choice per order. Checking paperwork never establishes physical delivery.</small>
+</section>
+<section id="between" hidden><div class="kicker">PURCHASE REVIEW</div><h1 tabindex="-1" id="saved"></h1><p class="lead" id="progress"></p><button type="button" class="primary" id="step">Open next order　→</button></section>
+<section id="resultsArea" hidden><div class="kicker">PERSONAL TRIAL　 /　 LOCAL ONLY</div><h1 tabindex="-1" id="finishline">Your six decisions</h1>
+<div id="cards"></div><h2>Decision log</h2><div id="details"></div><p id="explain"></p>
+<button type="button" id="download" class="primary">Save local results ↓</button> <a class="restart" href="field.html">New trial ↗</a></section>
+<details class="rules"><summary>What is being measured?</summary>
+<p>Each workflow gets one intact order, one change of supplier and one signature from another order. Six different purchase orders are sampled. The starting workflow and order within each group vary. Each arm uses the same format for signed inputs, verification, draft templates and choices. A local trained classifier selects tool order for the guided workflow. Fixed checks determine the result and both arms display the same rule-based recommendation.</p>
+<p>The browser prepares all six checks before the exercise. Time is measured from display to your first decision. Hidden-tab or interrupted cases are marked and excluded from the time median. Accuracy counts every decision. “Extra” counts unnecessary recipients and “missed” counts required recipients left out. This small, unblinded exercise cannot establish productivity gains. It omits signing, delivery and email work.</p></details>
+<footer><span>Synthetic orders　 /　 Nothing leaves your browser</span><a href="proof.html">Back to the order ↗</a></footer></main><script type="module" src="field.js"></script></body></html>

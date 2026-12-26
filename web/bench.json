@@ -1,0 +1,3846 @@
+{
+  "scores": {
+    "quantity": {
+      "correct": 48,
+      "falseClear": 48,
+      "falseHold": 0
+    },
+    "unique": {
+      "correct": 48,
+      "falseClear": 24,
+      "falseHold": 0
+    },
+    "formula": {
+      "correct": 96,
+      "falseClear": 0,
+      "falseHold": 0
+    },
+    "verified": {
+      "correct": 96,
+      "falseClear": 0,
+      "falseHold": 0
+    }
+  },
+  "rows": [
+    {
+      "lot": "synthetic-0",
+      "ranges": [
+        [
+          30,
+          67
+        ],
+        [
+          68,
+          100
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-1",
+      "ranges": [
+        [
+          1,
+          23
+        ],
+        [
+          24,
+          62
+        ],
+        [
+          63,
+          84
+        ]
+      ],
+      "group": "missing",
+      "total": 84,
+      "distinct": 84,
+      "missing": 16,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-2",
+      "ranges": [
+        [
+          1,
+          43
+        ],
+        [
+          31,
+          60
+        ],
+        [
+          61,
+          87
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 87,
+      "missing": 13,
+      "duplicates": 13,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-3",
+      "ranges": [
+        [
+          1,
+          30
+        ],
+        [
+          65,
+          100
+        ],
+        [
+          16,
+          64
+        ]
+      ],
+      "group": "duplicate",
+      "total": 115,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 15,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-4",
+      "ranges": [
+        [
+          44,
+          60
+        ],
+        [
+          1,
+          43
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-5",
+      "ranges": [
+        [
+          56,
+          82
+        ],
+        [
+          1,
+          38
+        ],
+        [
+          39,
+          55
+        ]
+      ],
+      "group": "missing",
+      "total": 82,
+      "distinct": 82,
+      "missing": 18,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-6",
+      "ranges": [
+        [
+          61,
+          97
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          46,
+          60
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 97,
+      "missing": 3,
+      "duplicates": 3,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-7",
+      "ranges": [
+        [
+          24,
+          54
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          55,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 107,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 7,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-8",
+      "ranges": [
+        [
+          64,
+          100
+        ],
+        [
+          43,
+          63
+        ],
+        [
+          1,
+          42
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-9",
+      "ranges": [
+        [
+          38,
+          59
+        ],
+        [
+          60,
+          99
+        ],
+        [
+          1,
+          37
+        ]
+      ],
+      "group": "missing",
+      "total": 99,
+      "distinct": 99,
+      "missing": 1,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-10",
+      "ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          33,
+          64
+        ],
+        [
+          65,
+          95
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 5,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-11",
+      "ranges": [
+        [
+          1,
+          25
+        ],
+        [
+          23,
+          62
+        ],
+        [
+          63,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 103,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 3,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-12",
+      "ranges": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          54
+        ],
+        [
+          55,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-13",
+      "ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          53
+        ],
+        [
+          54,
+          97
+        ]
+      ],
+      "group": "missing",
+      "total": 97,
+      "distinct": 97,
+      "missing": 3,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-14",
+      "ranges": [
+        [
+          66,
+          86
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          12,
+          65
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 86,
+      "missing": 14,
+      "duplicates": 14,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-15",
+      "ranges": [
+        [
+          21,
+          53
+        ],
+        [
+          54,
+          100
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "group": "duplicate",
+      "total": 109,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 9,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-16",
+      "ranges": [
+        [
+          33,
+          58
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-17",
+      "ranges": [
+        [
+          1,
+          30
+        ],
+        [
+          55,
+          95
+        ],
+        [
+          31,
+          54
+        ]
+      ],
+      "group": "missing",
+      "total": 95,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-18",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          33,
+          54
+        ],
+        [
+          55,
+          83
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 83,
+      "missing": 17,
+      "duplicates": 17,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-19",
+      "ranges": [
+        [
+          54,
+          100
+        ],
+        [
+          43,
+          53
+        ],
+        [
+          1,
+          49
+        ]
+      ],
+      "group": "duplicate",
+      "total": 107,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 7,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-20",
+      "ranges": [
+        [
+          45,
+          71
+        ],
+        [
+          1,
+          44
+        ],
+        [
+          72,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-21",
+      "ranges": [
+        [
+          71,
+          95
+        ],
+        [
+          25,
+          70
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "group": "missing",
+      "total": 95,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-22",
+      "ranges": [
+        [
+          30,
+          60
+        ],
+        [
+          1,
+          34
+        ],
+        [
+          61,
+          95
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 5,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-23",
+      "ranges": [
+        [
+          1,
+          31
+        ],
+        [
+          62,
+          100
+        ],
+        [
+          19,
+          61
+        ]
+      ],
+      "group": "duplicate",
+      "total": 113,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 13,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-24",
+      "ranges": [
+        [
+          27,
+          60
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-25",
+      "ranges": [
+        [
+          61,
+          97
+        ],
+        [
+          34,
+          60
+        ],
+        [
+          1,
+          33
+        ]
+      ],
+      "group": "missing",
+      "total": 97,
+      "distinct": 97,
+      "missing": 3,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-26",
+      "ranges": [
+        [
+          29,
+          58
+        ],
+        [
+          59,
+          90
+        ],
+        [
+          1,
+          38
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 90,
+      "missing": 10,
+      "duplicates": 10,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-27",
+      "ranges": [
+        [
+          1,
+          29
+        ],
+        [
+          13,
+          65
+        ],
+        [
+          66,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 117,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 17,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-28",
+      "ranges": [
+        [
+          47,
+          58
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          1,
+          46
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-29",
+      "ranges": [
+        [
+          25,
+          60
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          61,
+          88
+        ]
+      ],
+      "group": "missing",
+      "total": 88,
+      "distinct": 88,
+      "missing": 12,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-30",
+      "ranges": [
+        [
+          12,
+          69
+        ],
+        [
+          1,
+          28
+        ],
+        [
+          70,
+          83
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 83,
+      "missing": 17,
+      "duplicates": 17,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-31",
+      "ranges": [
+        [
+          69,
+          100
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "group": "duplicate",
+      "total": 117,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 17,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-32",
+      "ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          37,
+          58
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-33",
+      "ranges": [
+        [
+          66,
+          93
+        ],
+        [
+          48,
+          65
+        ],
+        [
+          1,
+          47
+        ]
+      ],
+      "group": "missing",
+      "total": 93,
+      "distinct": 93,
+      "missing": 7,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-34",
+      "ranges": [
+        [
+          1,
+          43
+        ],
+        [
+          30,
+          66
+        ],
+        [
+          67,
+          86
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 86,
+      "missing": 14,
+      "duplicates": 14,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-35",
+      "ranges": [
+        [
+          1,
+          31
+        ],
+        [
+          71,
+          100
+        ],
+        [
+          14,
+          70
+        ]
+      ],
+      "group": "duplicate",
+      "total": 118,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 18,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-36",
+      "ranges": [
+        [
+          48,
+          62
+        ],
+        [
+          1,
+          47
+        ],
+        [
+          63,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-37",
+      "ranges": [
+        [
+          1,
+          46
+        ],
+        [
+          55,
+          99
+        ],
+        [
+          47,
+          54
+        ]
+      ],
+      "group": "missing",
+      "total": 99,
+      "distinct": 99,
+      "missing": 1,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-38",
+      "ranges": [
+        [
+          1,
+          39
+        ],
+        [
+          57,
+          97
+        ],
+        [
+          37,
+          56
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 97,
+      "missing": 3,
+      "duplicates": 3,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-39",
+      "ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          70,
+          100
+        ],
+        [
+          29,
+          69
+        ]
+      ],
+      "group": "duplicate",
+      "total": 113,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 13,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-40",
+      "ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          55
+        ],
+        [
+          56,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-41",
+      "ranges": [
+        [
+          1,
+          46
+        ],
+        [
+          47,
+          56
+        ],
+        [
+          57,
+          89
+        ]
+      ],
+      "group": "missing",
+      "total": 89,
+      "distinct": 89,
+      "missing": 11,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-42",
+      "ranges": [
+        [
+          66,
+          82
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          5,
+          65
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 82,
+      "missing": 18,
+      "duplicates": 18,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-43",
+      "ranges": [
+        [
+          23,
+          64
+        ],
+        [
+          65,
+          100
+        ],
+        [
+          1,
+          37
+        ]
+      ],
+      "group": "duplicate",
+      "total": 115,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 15,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-44",
+      "ranges": [
+        [
+          1,
+          23
+        ],
+        [
+          66,
+          100
+        ],
+        [
+          24,
+          65
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-45",
+      "ranges": [
+        [
+          45,
+          56
+        ],
+        [
+          57,
+          95
+        ],
+        [
+          1,
+          44
+        ]
+      ],
+      "group": "missing",
+      "total": 95,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-46",
+      "ranges": [
+        [
+          22,
+          59
+        ],
+        [
+          60,
+          81
+        ],
+        [
+          1,
+          40
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 81,
+      "missing": 19,
+      "duplicates": 19,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-47",
+      "ranges": [
+        [
+          1,
+          24
+        ],
+        [
+          55,
+          100
+        ],
+        [
+          11,
+          54
+        ]
+      ],
+      "group": "duplicate",
+      "total": 114,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 14,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-48",
+      "ranges": [
+        [
+          66,
+          100
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          65
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-49",
+      "ranges": [
+        [
+          1,
+          24
+        ],
+        [
+          71,
+          83
+        ],
+        [
+          25,
+          70
+        ]
+      ],
+      "group": "missing",
+      "total": 83,
+      "distinct": 83,
+      "missing": 17,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-50",
+      "ranges": [
+        [
+          9,
+          55
+        ],
+        [
+          56,
+          84
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 84,
+      "missing": 16,
+      "duplicates": 16,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-51",
+      "ranges": [
+        [
+          23,
+          52
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          53,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 104,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 4,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-52",
+      "ranges": [
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          68
+        ],
+        [
+          69,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-53",
+      "ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          53,
+          95
+        ],
+        [
+          42,
+          52
+        ]
+      ],
+      "group": "missing",
+      "total": 95,
+      "distinct": 95,
+      "missing": 5,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-54",
+      "ranges": [
+        [
+          17,
+          52
+        ],
+        [
+          53,
+          81
+        ],
+        [
+          1,
+          35
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 81,
+      "missing": 19,
+      "duplicates": 19,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-55",
+      "ranges": [
+        [
+          34,
+          68
+        ],
+        [
+          1,
+          44
+        ],
+        [
+          69,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 111,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 11,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-56",
+      "ranges": [
+        [
+          25,
+          67
+        ],
+        [
+          68,
+          100
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-57",
+      "ranges": [
+        [
+          44,
+          54
+        ],
+        [
+          1,
+          43
+        ],
+        [
+          55,
+          94
+        ]
+      ],
+      "group": "missing",
+      "total": 94,
+      "distinct": 94,
+      "missing": 6,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-58",
+      "ranges": [
+        [
+          71,
+          88
+        ],
+        [
+          11,
+          70
+        ],
+        [
+          1,
+          22
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 88,
+      "missing": 12,
+      "duplicates": 12,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-59",
+      "ranges": [
+        [
+          35,
+          60
+        ],
+        [
+          1,
+          43
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 109,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 9,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-60",
+      "ranges": [
+        [
+          63,
+          100
+        ],
+        [
+          44,
+          62
+        ],
+        [
+          1,
+          43
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-61",
+      "ranges": [
+        [
+          1,
+          29
+        ],
+        [
+          30,
+          71
+        ],
+        [
+          72,
+          80
+        ]
+      ],
+      "group": "missing",
+      "total": 80,
+      "distinct": 80,
+      "missing": 20,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-62",
+      "ranges": [
+        [
+          56,
+          81
+        ],
+        [
+          31,
+          55
+        ],
+        [
+          1,
+          49
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 81,
+      "missing": 19,
+      "duplicates": 19,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-63",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          42,
+          70
+        ],
+        [
+          71,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 108,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 8,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-64",
+      "ranges": [
+        [
+          72,
+          100
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          49,
+          71
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-65",
+      "ranges": [
+        [
+          67,
+          83
+        ],
+        [
+          46,
+          66
+        ],
+        [
+          1,
+          45
+        ]
+      ],
+      "group": "missing",
+      "total": 83,
+      "distinct": 83,
+      "missing": 17,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-66",
+      "ranges": [
+        [
+          63,
+          86
+        ],
+        [
+          28,
+          62
+        ],
+        [
+          1,
+          41
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 86,
+      "missing": 14,
+      "duplicates": 14,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-67",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          67,
+          100
+        ],
+        [
+          45,
+          66
+        ]
+      ],
+      "group": "duplicate",
+      "total": 105,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 5,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-68",
+      "ranges": [
+        [
+          56,
+          100
+        ],
+        [
+          27,
+          55
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-69",
+      "ranges": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          60
+        ],
+        [
+          61,
+          85
+        ]
+      ],
+      "group": "missing",
+      "total": 85,
+      "distinct": 85,
+      "missing": 15,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-70",
+      "ranges": [
+        [
+          45,
+          71
+        ],
+        [
+          72,
+          96
+        ],
+        [
+          1,
+          48
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 96,
+      "missing": 4,
+      "duplicates": 4,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-71",
+      "ranges": [
+        [
+          19,
+          59
+        ],
+        [
+          1,
+          38
+        ],
+        [
+          60,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 120,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 20,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-72",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          54,
+          100
+        ],
+        [
+          50,
+          53
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-73",
+      "ranges": [
+        [
+          42,
+          55
+        ],
+        [
+          56,
+          85
+        ],
+        [
+          1,
+          41
+        ]
+      ],
+      "group": "missing",
+      "total": 85,
+      "distinct": 85,
+      "missing": 15,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-74",
+      "ranges": [
+        [
+          68,
+          85
+        ],
+        [
+          10,
+          67
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 85,
+      "missing": 15,
+      "duplicates": 15,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-75",
+      "ranges": [
+        [
+          66,
+          100
+        ],
+        [
+          46,
+          65
+        ],
+        [
+          1,
+          49
+        ]
+      ],
+      "group": "duplicate",
+      "total": 104,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 4,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-76",
+      "ranges": [
+        [
+          1,
+          26
+        ],
+        [
+          27,
+          58
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-77",
+      "ranges": [
+        [
+          61,
+          81
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          31,
+          60
+        ]
+      ],
+      "group": "missing",
+      "total": 81,
+      "distinct": 81,
+      "missing": 19,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-78",
+      "ranges": [
+        [
+          8,
+          65
+        ],
+        [
+          66,
+          81
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 81,
+      "missing": 19,
+      "duplicates": 19,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-79",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          58,
+          100
+        ],
+        [
+          36,
+          57
+        ]
+      ],
+      "group": "duplicate",
+      "total": 114,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 14,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-80",
+      "ranges": [
+        [
+          50,
+          52
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          53,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-81",
+      "ranges": [
+        [
+          33,
+          69
+        ],
+        [
+          70,
+          84
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "group": "missing",
+      "total": 84,
+      "distinct": 84,
+      "missing": 16,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-82",
+      "ranges": [
+        [
+          14,
+          56
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          57,
+          82
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 82,
+      "missing": 18,
+      "duplicates": 18,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-83",
+      "ranges": [
+        [
+          1,
+          32
+        ],
+        [
+          62,
+          100
+        ],
+        [
+          29,
+          61
+        ]
+      ],
+      "group": "duplicate",
+      "total": 104,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 4,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-84",
+      "ranges": [
+        [
+          1,
+          29
+        ],
+        [
+          30,
+          60
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-85",
+      "ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          50,
+          68
+        ],
+        [
+          69,
+          96
+        ]
+      ],
+      "group": "missing",
+      "total": 96,
+      "distinct": 96,
+      "missing": 4,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-86",
+      "ranges": [
+        [
+          55,
+          87
+        ],
+        [
+          1,
+          27
+        ],
+        [
+          15,
+          54
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 87,
+      "missing": 13,
+      "duplicates": 13,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-87",
+      "ranges": [
+        [
+          71,
+          100
+        ],
+        [
+          14,
+          70
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "group": "duplicate",
+      "total": 113,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 13,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-88",
+      "ranges": [
+        [
+          53,
+          100
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          25,
+          52
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-89",
+      "ranges": [
+        [
+          70,
+          86
+        ],
+        [
+          34,
+          69
+        ],
+        [
+          1,
+          33
+        ]
+      ],
+      "group": "missing",
+      "total": 86,
+      "distinct": 86,
+      "missing": 14,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-90",
+      "ranges": [
+        [
+          16,
+          61
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          62,
+          84
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 84,
+      "missing": 16,
+      "duplicates": 16,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-91",
+      "ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          34,
+          60
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 103,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 3,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    },
+    {
+      "lot": "synthetic-92",
+      "ranges": [
+        [
+          32,
+          58
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "group": "clear",
+      "total": 100,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "clear",
+        "verified": "clear"
+      }
+    },
+    {
+      "lot": "synthetic-93",
+      "ranges": [
+        [
+          72,
+          90
+        ],
+        [
+          1,
+          44
+        ],
+        [
+          45,
+          71
+        ]
+      ],
+      "group": "missing",
+      "total": 90,
+      "distinct": 90,
+      "missing": 10,
+      "duplicates": 0,
+      "methods": {
+        "quantity": "missing",
+        "unique": "missing",
+        "formula": "missing",
+        "verified": "missing"
+      }
+    },
+    {
+      "lot": "synthetic-94",
+      "ranges": [
+        [
+          23,
+          58
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          59,
+          92
+        ]
+      ],
+      "group": "both",
+      "total": 100,
+      "distinct": 92,
+      "missing": 8,
+      "duplicates": 8,
+      "methods": {
+        "quantity": "clear",
+        "unique": "missing",
+        "formula": "both",
+        "verified": "both"
+      }
+    },
+    {
+      "lot": "synthetic-95",
+      "ranges": [
+        [
+          16,
+          58
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "group": "duplicate",
+      "total": 118,
+      "distinct": 100,
+      "missing": 0,
+      "duplicates": 18,
+      "methods": {
+        "quantity": "clear",
+        "unique": "clear",
+        "formula": "duplicate",
+        "verified": "duplicate"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which suppliers both listed serial 037?",
+      "expected": "overlap",
+      "previous": "unknown",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.022,
+        "overlap": 0.9524,
+        "receipt": 0.0136,
+        "unknown": 0.012
+      },
+      "training": 80
+    },
+    {
+      "q": "How many different labels do we have?",
+      "expected": "coverage",
+      "previous": "coverage",
+      "intent": "coverage",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.9562,
+        "overlap": 0.0086,
+        "receipt": 0.0217,
+        "unknown": 0.0135
+      },
+      "training": 80
+    },
+    {
+      "q": "Is the review paused?",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0231,
+        "overlap": 0.0241,
+        "receipt": 0.9297,
+        "unknown": 0.023
+      },
+      "training": 80
+    },
+    {
+      "q": "What is the delivery address?",
+      "expected": "unknown",
+      "previous": "unknown",
+      "intent": "unknown",
+      "reason": "Outside document scope",
+      "scores": {
+        "coverage": 0.0358,
+        "overlap": 0.0302,
+        "receipt": 0.0309,
+        "unknown": 0.9031
+      },
+      "training": 80
+    },
+    {
+      "q": "Where do the supplier ranges intersect?",
+      "expected": "overlap",
+      "previous": "overlap",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0091,
+        "overlap": 0.9472,
+        "receipt": 0.0104,
+        "unknown": 0.0333
+      },
+      "training": 80
+    },
+    {
+      "q": "Which numbers are absent from the sheets?",
+      "expected": "coverage",
+      "previous": "overlap",
+      "intent": "coverage",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.7129,
+        "overlap": 0.1816,
+        "receipt": 0.0636,
+        "unknown": 0.042
+      },
+      "training": 80
+    },
+    {
+      "q": "Did we issue a payment?",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0611,
+        "overlap": 0.0256,
+        "receipt": 0.8769,
+        "unknown": 0.0365
+      },
+      "training": 80
+    },
+    {
+      "q": "Did the laptops physically arrive?",
+      "expected": "unknown",
+      "previous": "receipt",
+      "intent": "unknown",
+      "reason": "Outside document scope",
+      "scores": {
+        "coverage": 0.0427,
+        "overlap": 0.0499,
+        "receipt": 0.0292,
+        "unknown": 0.8782
+      },
+      "training": 80
+    },
+    {
+      "q": "What did B and A both claim?",
+      "expected": "overlap",
+      "previous": "receipt",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0381,
+        "overlap": 0.8753,
+        "receipt": 0.0416,
+        "unknown": 0.045
+      },
+      "training": 80
+    },
+    {
+      "q": "Do the reports cover the entire serial range?",
+      "expected": "coverage",
+      "previous": "unknown",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.2044,
+        "overlap": 0.5914,
+        "receipt": 0.0952,
+        "unknown": 0.109
+      },
+      "training": 80
+    },
+    {
+      "q": "Can a person start the review yet?",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0146,
+        "overlap": 0.0163,
+        "receipt": 0.9576,
+        "unknown": 0.0115
+      },
+      "training": 80
+    },
+    {
+      "q": "Where is the driver?",
+      "expected": "unknown",
+      "previous": "unknown",
+      "intent": "unknown",
+      "reason": "Outside document scope",
+      "scores": {
+        "coverage": 0.0129,
+        "overlap": 0.0329,
+        "receipt": 0.0142,
+        "unknown": 0.9401
+      },
+      "training": 80
+    },
+    {
+      "q": "Find repeated identifiers across vendors.",
+      "expected": "overlap",
+      "previous": "overlap",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0597,
+        "overlap": 0.8657,
+        "receipt": 0.0245,
+        "unknown": 0.0501
+      },
+      "training": 80
+    },
+    {
+      "q": "Count the gaps in this lot.",
+      "expected": "coverage",
+      "previous": "unknown",
+      "intent": "coverage",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.8541,
+        "overlap": 0.0495,
+        "receipt": 0.0509,
+        "unknown": 0.0454
+      },
+      "training": 80
+    },
+    {
+      "q": "Show the current receipt status.",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0595,
+        "overlap": 0.0173,
+        "receipt": 0.8699,
+        "unknown": 0.0533
+      },
+      "training": 80
+    },
+    {
+      "q": "What is the weather tomorrow?",
+      "expected": "unknown",
+      "previous": "unknown",
+      "intent": "unknown",
+      "reason": "Unsupported question",
+      "scores": {
+        "coverage": 0.0906,
+        "overlap": 0.0978,
+        "receipt": 0.0878,
+        "unknown": 0.7238
+      },
+      "training": 80
+    },
+    {
+      "q": "Who is disputing ownership of a serial?",
+      "expected": "overlap",
+      "previous": "unknown",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0351,
+        "overlap": 0.9063,
+        "receipt": 0.018,
+        "unknown": 0.0407
+      },
+      "training": 80
+    },
+    {
+      "q": "What is the unique serial count?",
+      "expected": "coverage",
+      "previous": "coverage",
+      "intent": "coverage",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.8802,
+        "overlap": 0.0806,
+        "receipt": 0.0187,
+        "unknown": 0.0204
+      },
+      "training": 80
+    },
+    {
+      "q": "Has money moved on this order?",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0138,
+        "overlap": 0.0255,
+        "receipt": 0.8833,
+        "unknown": 0.0774
+      },
+      "training": 80
+    },
+    {
+      "q": "What is the unit price?",
+      "expected": "unknown",
+      "previous": "unknown",
+      "intent": "unknown",
+      "reason": "Unsupported question",
+      "scores": {
+        "coverage": 0.125,
+        "overlap": 0.0606,
+        "receipt": 0.0617,
+        "unknown": 0.7527
+      },
+      "training": 80
+    },
+    {
+      "q": "Which numbers have two claimants?",
+      "expected": "overlap",
+      "previous": "unknown",
+      "intent": "overlap",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.1975,
+        "overlap": 0.663,
+        "receipt": 0.0775,
+        "unknown": 0.062
+      },
+      "training": 80
+    },
+    {
+      "q": "Are we missing any serials on paper?",
+      "expected": "coverage",
+      "previous": "coverage",
+      "intent": "coverage",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.7803,
+        "overlap": 0.14,
+        "receipt": 0.0539,
+        "unknown": 0.0258
+      },
+      "training": 80
+    },
+    {
+      "q": "Has this order been put on hold?",
+      "expected": "receipt",
+      "previous": "receipt",
+      "intent": "receipt",
+      "reason": "Model selection",
+      "scores": {
+        "coverage": 0.0272,
+        "overlap": 0.0357,
+        "receipt": 0.8436,
+        "unknown": 0.0935
+      },
+      "training": 80
+    },
+    {
+      "q": "Is the truck at the loading dock?",
+      "expected": "unknown",
+      "previous": "unknown",
+      "intent": "unknown",
+      "reason": "Outside document scope",
+      "scores": {
+        "coverage": 0.2023,
+        "overlap": 0.0952,
+        "receipt": 0.1646,
+        "unknown": 0.538
+      },
+      "training": 80
+    }
+  ],
+  "edits": [
+    {
+      "lot": "synthetic-0",
+      "before": [
+        [
+          30,
+          67
+        ],
+        [
+          68,
+          100
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "after": [
+        [
+          68,
+          100
+        ],
+        [
+          30,
+          67
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-4",
+      "before": [
+        [
+          44,
+          60
+        ],
+        [
+          1,
+          43
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          43
+        ],
+        [
+          44,
+          60
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-8",
+      "before": [
+        [
+          64,
+          100
+        ],
+        [
+          43,
+          63
+        ],
+        [
+          1,
+          42
+        ]
+      ],
+      "after": [
+        [
+          43,
+          63
+        ],
+        [
+          64,
+          100
+        ],
+        [
+          1,
+          42
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-12",
+      "before": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          54
+        ],
+        [
+          55,
+          100
+        ]
+      ],
+      "after": [
+        [
+          41,
+          54
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          55,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-16",
+      "before": [
+        [
+          33,
+          58
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "after": [
+        [
+          59,
+          100
+        ],
+        [
+          33,
+          58
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-20",
+      "before": [
+        [
+          45,
+          71
+        ],
+        [
+          1,
+          44
+        ],
+        [
+          72,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          44
+        ],
+        [
+          45,
+          71
+        ],
+        [
+          72,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-24",
+      "before": [
+        [
+          27,
+          60
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          26
+        ],
+        [
+          27,
+          60
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-28",
+      "before": [
+        [
+          47,
+          58
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          1,
+          46
+        ]
+      ],
+      "after": [
+        [
+          59,
+          100
+        ],
+        [
+          47,
+          58
+        ],
+        [
+          1,
+          46
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-32",
+      "before": [
+        [
+          1,
+          36
+        ],
+        [
+          59,
+          100
+        ],
+        [
+          37,
+          58
+        ]
+      ],
+      "after": [
+        [
+          59,
+          100
+        ],
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          58
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-36",
+      "before": [
+        [
+          48,
+          62
+        ],
+        [
+          1,
+          47
+        ],
+        [
+          63,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          62
+        ],
+        [
+          63,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-40",
+      "before": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          55
+        ],
+        [
+          56,
+          100
+        ]
+      ],
+      "after": [
+        [
+          48,
+          55
+        ],
+        [
+          1,
+          47
+        ],
+        [
+          56,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-44",
+      "before": [
+        [
+          1,
+          23
+        ],
+        [
+          66,
+          100
+        ],
+        [
+          24,
+          65
+        ]
+      ],
+      "after": [
+        [
+          66,
+          100
+        ],
+        [
+          1,
+          23
+        ],
+        [
+          24,
+          65
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-48",
+      "before": [
+        [
+          66,
+          100
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          65
+        ]
+      ],
+      "after": [
+        [
+          1,
+          33
+        ],
+        [
+          66,
+          100
+        ],
+        [
+          34,
+          65
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-52",
+      "before": [
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          68
+        ],
+        [
+          69,
+          100
+        ]
+      ],
+      "after": [
+        [
+          34,
+          68
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          69,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-56",
+      "before": [
+        [
+          25,
+          67
+        ],
+        [
+          68,
+          100
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "after": [
+        [
+          68,
+          100
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-60",
+      "before": [
+        [
+          63,
+          100
+        ],
+        [
+          44,
+          62
+        ],
+        [
+          1,
+          43
+        ]
+      ],
+      "after": [
+        [
+          44,
+          62
+        ],
+        [
+          63,
+          100
+        ],
+        [
+          1,
+          43
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-64",
+      "before": [
+        [
+          72,
+          100
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          49,
+          71
+        ]
+      ],
+      "after": [
+        [
+          1,
+          48
+        ],
+        [
+          72,
+          100
+        ],
+        [
+          49,
+          71
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-68",
+      "before": [
+        [
+          56,
+          100
+        ],
+        [
+          27,
+          55
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "after": [
+        [
+          27,
+          55
+        ],
+        [
+          56,
+          100
+        ],
+        [
+          1,
+          26
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-72",
+      "before": [
+        [
+          1,
+          49
+        ],
+        [
+          54,
+          100
+        ],
+        [
+          50,
+          53
+        ]
+      ],
+      "after": [
+        [
+          54,
+          100
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          50,
+          53
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-76",
+      "before": [
+        [
+          1,
+          26
+        ],
+        [
+          27,
+          58
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "after": [
+        [
+          27,
+          58
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-80",
+      "before": [
+        [
+          50,
+          52
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          53,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          49
+        ],
+        [
+          50,
+          52
+        ],
+        [
+          53,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-84",
+      "before": [
+        [
+          1,
+          29
+        ],
+        [
+          30,
+          60
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "after": [
+        [
+          30,
+          60
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          61,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-88",
+      "before": [
+        [
+          53,
+          100
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          25,
+          52
+        ]
+      ],
+      "after": [
+        [
+          1,
+          24
+        ],
+        [
+          53,
+          100
+        ],
+        [
+          25,
+          52
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    },
+    {
+      "lot": "synthetic-92",
+      "before": [
+        [
+          32,
+          58
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "after": [
+        [
+          1,
+          31
+        ],
+        [
+          32,
+          58
+        ],
+        [
+          59,
+          100
+        ]
+      ],
+      "serialFrequenciesUnchanged": true,
+      "rejected": true
+    }
+  ]
+}

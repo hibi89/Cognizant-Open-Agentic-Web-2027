@@ -1,0 +1,7 @@
+[
+["overlap","Which suppliers both listed serial 037?"],["coverage","How many different labels do we have?"],["receipt","Is the review paused?"],["unknown","What is the delivery address?"],
+["overlap","Where do the supplier ranges intersect?"],["coverage","Which numbers are absent from the sheets?"],["receipt","Did we issue a payment?"],["unknown","Did the laptops physically arrive?"],
+["overlap","What did B and A both claim?"],["coverage","Do the reports cover the entire serial range?"],["receipt","Can a person start the review yet?"],["unknown","Where is the driver?"],
+["overlap","Find repeated identifiers across vendors."],["coverage","Count the gaps in this lot."],["receipt","Show the current receipt status."],["unknown","What is the weather tomorrow?"],
+["overlap","Who is disputing ownership of a serial?"],["coverage","What is the unique serial count?"],["receipt","Has money moved on this order?"],["unknown","What is the unit price?"],
+["overlap","Which numbers have two claimants?"],["coverage","Are we missing any serials on paper?"],["receipt","Has this order been put on hold?"],["unknown","Is the truck at the loading dock?"]]

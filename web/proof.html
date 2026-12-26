@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self';style-src 'self';connect-src 'self';object-src 'none';base-uri 'none';form-action 'none'">
+<title>Count Once · Supplier check</title>
+<meta name="description" content="Trace a laptop across three signed synthetic supplier reports. Compare the count, the supplier assignment and the signatures in your browser.">
+<link rel="preload" href="PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="proof.css"></head>
+<body data-mode="original" data-stage="ready">
+<a class="skip" href="#flow">Skip to review</a>
+<header><nav><a class="brand" href="./proof.html"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 20H7V7h13v3M22 12h3v13H12v-3M11.8 13v6m4.1-7v8m4.2-7v6" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Count Once</a>
+<div class="links"><a href="proof.html" aria-current="page">Supplier check</a><a href="index.html">Duplicates</a><a href="judge.html">Agents</a><a href="trial.html">Trial</a></div>
+<span class="env"><i></i> Local simulation</span>
+</nav></header>
+<main id="flow">
+<div class="intro"><div><div class="kicker" id="meta">RECEIVING　 /　 SYNTHETIC SHIPMENT</div>
+<h1><span id="qhead">Who claimed laptop </span><span id="serial">035</span>?</h1></div>
+<div class="pick"><label for="lot">Order</label><select id="lot" disabled></select><button id="adjust" disabled>Adjust split</button><button id="restore" disabled><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.5 10A9 9 0 1 1 5 18"/></svg>Reset</button></div></div>
+<div class="hero">
+<section class="desk" aria-label="Assignment comparison">
+<div class="rail"><span><i></i> Assignment</span><span id="sealStatus" aria-hidden="true"></span><span id="case">Verifying original</span></div>
+<div class="tickets">
+<article class="ticket" id="left"><div class="tagline">Signed original</div><div class="print"><span>Supplier <b id="old">–</b></span><i class="stamp" aria-hidden="true">01</i></div><div class="stub"><div class="code"></div><strong class="no">—</strong></div></article>
+<span class="arrow"><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span>
+<article class="ticket" id="right"><div class="tagline">Working copy</div><div class="print"><span>Supplier <b id="now">–</b></span><i class="stamp" aria-hidden="true">02</i></div><div class="stub"><div class="code"></div><strong class="no">—</strong></div></article>
+</div><div class="strip" id="strip" aria-hidden="true"></div>
+<div class="remark"><div id="story">Reading the three original reports…</div><button id="detail" disabled>See ranges <span>↘</span></button></div>
+</section>
+<section class="side">
+<div class="stat"><div><small>Unique serials</small><strong id="distinct">—</strong><span> / 100</span></div><div class="substat"><div>Missing <b id="missing">—</b></div><div>Duplicates <b id="duplicates">—</b></div></div></div>
+<div id="stage" role="status" aria-atomic="true"><small id="eyebrow">Loading</small><h2 id="action">Checking sources…</h2><p id="note">The original reports must pass verification first.</p></div>
+<div class="command"><form id="ask" hidden><label class="sr" for="query">Ask about a serial or quantity</label><input id="query" maxlength="140" autocomplete="off" placeholder="Who claimed laptop 035?" required><button id="run" type="submit">Ask agents <span>↗</span></button></form>
+<button id="next" class="primary" disabled>Loading…</button>
+<div class="minor"><button id="secondary" disabled>Check original</button><button id="control" disabled>Try another test</button></div></div>
+</section></div>
+<div id="scan" hidden><span>REVIEWER → AUDITOR</span><strong id="stepsNow"></strong><button id="inspectTrace">Show evidence ↗</button></div>
+<section class="ledger" id="ledger" tabindex="-1">
+<div class="title"><h2>Supplier reports</h2><span id="source">Checking source files…</span></div>
+<table><thead><tr><th>Supplier</th><th>Signed range</th><th>Copy range</th><th>Signature on copy</th></tr></thead><tbody id="reports"></tbody></table>
+</section>
+<section id="bench">
+<div class="title"><h2>What does each check catch?</h2><button id="compare">Run 25 orders <span>↗</span></button></div>
+<p id="benchhint">Compare counts, saved ranges and signatures on the same 25 orders. Each has an unchanged copy and two controlled edits.</p>
+<div id="results" role="status"></div>
+</section>
+<section class="testLane"><div><h2>What did the agents add?</h2><p>Try six decisions with the same signature checks and draft templates. Compare your own results in this browser.</p></div><a href="field.html">Try the comparison →</a></section>
+<footer><span>Synthetic data only　 /　 No proof of delivery or payment authority</span><a href="trial.html">Try the ten-decision study ↗</a></footer>
+</main>
+<dialog id="viewer" aria-labelledby="dtitle"><div class="dhead"><small>Count Once　 /　 Local review</small><button id="close" aria-label="Close">×</button></div><h2 id="dtitle"></h2><div id="content"></div><div class="tail"><button id="save" class="primary">Save evidence ↓</button><button id="back">Return to order</button></div></dialog>
+<dialog id="editor" aria-labelledby="etitle"><div class="dhead"><small>Controlled edit</small><button id="cancel" aria-label="Close">×</button></div><h2 id="etitle">Move the supplier boundary</h2><p id="ehint"></p><div class="split"><label for="boundary">Last laptop on A’s report</label><output id="value" for="boundary"></output></div><input type="range" id="boundary" step="1"><div id="bands" aria-live="polite"></div><p>Adjust up to ten laptops in either direction. The original signatures stay attached. No source file is modified.</p><div class="tail"><button class="primary" id="apply">Compare this copy →</button><button id="undo">Original split</button></div></dialog><noscript>JavaScript and a browser supporting Ed25519 are required.</noscript>
+<script type="module" src="proof.js"></script></body></html>

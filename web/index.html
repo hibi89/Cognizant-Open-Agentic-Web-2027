@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A hundred laptops claimed, but who claimed serial 037? Trace signed sample reports with two in-browser agents.">
+<title>Count Once · Serial review</title><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com/hibi89/hibi89.github.io/9ab61b5ef9b6a7bcdcf939167db77e24d9f64dfd/count-once/peer/; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><link rel="preload" href="PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="light.js"></script></head>
+<body><a class="skip" href="#evidence">Skip to inspection</a>
+<header><div class="mast">
+<a href="./" class="brand"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 20H7V7h13v3M22 12h3v13H12v-3M11.8 13v6m4.1-7v8m4.2-7v6" stroke="var(--card)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Count Once</a>
+<div class="nav"><a href="#inspection">Review</a><a href="#register">Receiving</a><a href="#method">Method</a>
+<button class="lit" id="theme" type="button" aria-label="Switch theme" title="Switch theme"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></g><path class="moon" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button></div></div></header>
+<main id="inspection">
+<div class="intro">
+<div><div class="eyebrow">Lot 08 <i></i> 100 laptops <i></i> Synthetic shipment</div>
+<h1><span id="claimHeading"></span><span id="headline" role="status" aria-atomic="true">Checking reports…</span></h1><p id="limits">Physical receipt unverified · no payment authority</p>
+</div>
+<div id="finding" hidden><div class="flag"><strong id="verdict"></strong><span id="action"></span></div><span id="evidenceNote" role="status">Checking signatures…</span></div></div>
+<nav class="extensions" aria-label="Other signed examples"><a href="proof.html">Trace a supplier change <span>↗</span></a><a href="judge.html">Blind review</a><a href="trial.html">Timed trial</a></nav><section id="contrast" hidden aria-live="polite"></section><nav class="cases" aria-label="Choose signed revision">
+<button data-n="0" aria-pressed="false"><b>01</b>Original claims</button><button data-n="1"><b>02</b>Add 24 boxes</button><button data-n="2"><b>03</b>Fill the gap</button><button data-n="3"><b>04</b>Correct B</button></nav>
+<div id="unavailable" hidden><div role="alert"><strong>Review paused</strong><p id="failure"></p></div><button id="retry">Retry verification</button></div>
+<div class="grid" id="evidence" hidden>
+<div class="work">
+<article class="bench" aria-labelledby="caseTitle">
+<div class="row"><span id="caseMark"></span><span class="bench-label">1 box = 1 laptop</span></div>
+<h2 id="caseTitle" tabindex="-1"></h2>
+<div id="tickets"></div>
+<div id="tip" role="status"></div>
+<details id="trail" hidden><summary id="trailTitle"></summary>
+<div id="claimPath"></div><p id="trailHint"></p></details></article>
+<div class="lead">
+<div class="row"><label for="question">Ask the agents</label><small>In this browser</small></div>
+<div class="query"><input id="question" type="text" maxlength="120" spellcheck="false" autocomplete="off" placeholder="Who claimed box 37?"><button id="run" disabled>Trace <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10h14M10 3l7 7-7 7"/></svg></button></div>
+</div>
+</div>
+<article class="map">
+<div class="row map-title"><h2>Serial map</h2><span class="tiny">001 – 100</span><button id="mapResult" aria-controls="caseTitle"></button></div>
+<div id="cells" role="group" aria-label="100 numbered boxes. Use arrow keys to inspect."></div>
+<div class="legend"><span><i></i>One claim</span><span><i></i>Two claims</span><span><i></i>Missing</span></div>
+<div id="exceptions" aria-label="Inspect a range" role="group"></div>
+</article></div>
+<article id="report" hidden tabindex="-1" aria-label="Agent findings"></article>
+<section id="breakdown" hidden><article>
+<div class="row"><h2>Signed reports</h2><b id="badge">CHECKING</b></div><div id="sources"></div></article>
+<article><div id="counts"></div><h3 id="story"></h3><p id="reason"></p></article></section>
+<section id="delta" hidden></section>
+<section id="register" hidden>
+<div><span class="tiny">Receiving exercise</span><h2>Does the delivery match?</h2>
+<p>Compare sample scans with this revision. Each box should appear once. The scan never changes a signed report or authorizes payment.</p></div>
+<div><div class="switches" aria-label="Sample scan list" role="group">
+<button data-scan="all">100 different IDs</button><button data-scan="repeat">One repeated</button><button data-scan="foreign">Wrong ID</button><button data-scan="short">One missing</button>
+</div><div id="scan" role="status">Select a sample to compare locally.</div></div></section>
+<div id="method"><span class="tiny">Method &amp; limits</span><h2>Why check the serials?</h2>
+<div class="notes"><p>Two roles, one local Qwen3 4B model. In a recorded trial, both counted 100 and recommended a hold. Counting the unique serials reveals what they missed.</p>
+<p>In the third report, all 100 numbers appear. There are still 124 claims. Filling a gap does not resolve two claims on the same box.</p>
+<p>These signed reports are synthetic. A verified signature tells you who issued a sheet in this demo. Only a person can check the laptops. No funds move here.</p></div>
+<details><summary>Technical notes &amp; open files</summary><p>A Neuro SAN reviewer and auditor run in the browser. A small local classifier trained on 33 example questions chooses what to check first. Tools compute counts and status. Qwen answers are from a separate trial. No remote language model is called.</p>
+<p>After a review, you can opt in to load a receiving policy from another origin. Both sites are maintained by IL LABS. No independent company attests to these samples.</p>
+<button id="checks">Test runtime safeguards</button><p id="checkResult" role="status"></p>
+<a href="agent-manifest.json">Manifest ↗</a>　<a href="order_review.network.json">Network ↗</a>　<a href="reports.json">Signed data ↗</a>　<a href="LICENSE">Runtime license ↗</a>　<a href="OFL.txt">Type license ↗</a></details></div>
+<footer>IL LABS <span>Count Once　 /　 Sample lot 08</span></footer></main><script type="module" src="main.js"></script></body></html>
