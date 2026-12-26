@@ -2,6 +2,9 @@
 
 > [1월 이어서 개발 · Count Once](docs/JANUARY.md) · [실행 코드 브랜치](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/work/january) · 첫 과제 **C1**. 이 브랜치의 [web 실행 안내](web/README.md)를 함께 읽는다.
 
+**2026-12-26 KST · work/january · [기존 실행본 반입](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/commit/39dd7a8714555fb4686136e4fa5445e79985073f)**
+별도 압축 해제본, Node 24.22.3. node verify-local.mjs · 원본 일치 100, 배정 이동 25, 다른 서명 25, 로컬 HTTP 경로 9개 통과. 실제 브라우저 조작과 배포는 별도. 다음 작업은 **C1 · web/proof.js의 035 사례를 브라우저에서 자동 검증**. 아래 과거 계획과 구분한다.
+
 > 2026-12-26 · 자체 ML 분석 엔진과 IL LABS Quality Engine(QE)은 설계·구현·검수·발표 범위에서 제외한다. 일반 회귀 시험과 대회 필수 기술은 유지한다.
 
 ## 2026-12-25 · [확정 구성](README.md)
