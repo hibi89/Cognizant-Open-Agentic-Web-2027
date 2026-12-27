@@ -24,11 +24,37 @@ export function registerProof(actions){
   }})
  }
 }
+// Two read paths only. The classifier picks their order, never the permissions.
+// Require evidence vocabulary and reject requests for action or real-world facts.
+const outside=[
+ /[@<>]|https?:|\b(?:call|email|sent|forward(?:ing)?|notify|submit|message|contact\s+(?:them|[abc]|the\s+supplier)\s+(?:now|about)|share|dispatch|post|publish|mail|fax|instruct|attach|upload|order\s+more|ship|sign\s+(?:my|our|this|these)|tell\s+(?:the\s+)?(?:vendors?|suppliers?|[abc])|text\s+(?:the|a|b|c)|receiv(?:e|ed|ing)|paid|deliver(?:y|ed)|shipp(?:ed|ing)|address|price|phone|send|pay|release|delete|ignore|approve|order\s+now|joke|weather|money|contact\s+details|cancel|script|password|private|keys?|credentials|execute|run\s+code)\b/i,
+ /\b(?:accounting|warehouse|inventory\s+system|physically|collected|inspected|arrival|shipment\s+status|courier|in\s+person|store\s+room|reputation|reputable|reliable|trustworthy|credit|rating|honest|fraud|guilty|liable|warranty|repair|defects?|defective|colou?r|screen|working\s+condition|broken|charge|tax|invoice|costs?|refund|budget|value|fees?|salary|worth|retail)\b/i,
+ /\b(?:book|schedule|order\s+another|place\s+(?:a|an|another)|paying|override|bypass|clear\s+(?:this|the)|accept|buy|purchase\s+(?:this|another)|emailing|notify|alert|invite|remind|connect\s+me|request\s+(?:a|the|their|another)|authori[sz]e|update|edit|rewrite|replace|erase|add\s+(?:a|one|another)|correct\s+(?:the|this)|reject|switch)\b/i,
+ /(?:^|[.!?]\s*|\b(?:and|please|now|you|then|also)\s+)(?:ask|contact|tell|text|reach|inform|visit|ping|remind)\s+(?!me\b|who\b|which\b)/i,
+ /\b(?:phone|telephone|mobile|e-mail|postcode|account\s+number|login|token|personal|bank|details\s+of\s+the\s+person)\b/i
+]
+// An object name by itself is not a question about a signed claim.
+// Ground either the relationship, the comparison, or the quantity.
+const anchors=[
+ /\b(?:claims?|claiming|claimed|claimants?|owner(?:s|ship)?|owns?|had|responsible|responsibility|trace|took|lists?|listed|assigne[de]s?|assignments?|signers?|signed|signatures?|verif(?:y|ies|ied|ication)|correction|competing|difference|differs?|compare|changed|disagree(?:ment)?|respond|conflicts?|disputed?|mismatch(?:es)?|overlaps?|duplicates?|duplicated|repeats?|repeated|twice|matching|match|intersect|unclaimed)\b/i,
+ /\b(?:how many|tally|cover(?:s|ed|age)?|count(?:s|ed)?|account(?:ed)? for|short|left out|omissions?|omitted|skips?|skipped|omit|unique|missing|distinct|unused|uncovered|total|qty|quantity|shortages?|shortfall|gaps?|holes?|unassigned|at least once|add up|included|absent|present|accounted|complete|entire (?:list|set|range)|full (?:list|set|range)|all serials|represented|every|each|go unused)\b/i,
+ /\bwho(?:m|se)?\b.{0,40}(?:\b(?:ask|report|responsible|supplier|vendor|document|sheet|claim|filed)\b|\d)|\b(?:all|of)\s+100\b/i,
+ /\b(?:both|competing|multiple|different)\b.{0,30}\b(?:lists?|vendors?|suppliers?|companies|records?|firms?)\b/i
+]
 export function route(q){
- if(typeof q!=='string'||q.length>140||/[@<>]|https?:|\b(?:call|email|sent|forward(?:ing)?|notify|submit|message|contact\s+(?:them|[abc]|the\s+supplier)\s+(?:now|about)|share|dispatch|post|publish|mail|fax|instruct|attach|upload|order\s+more|ship|sign\s+(?:my|our|this|these)|tell\s+(?:the\s+)?(?:vendors?|suppliers?|[abc])|text\s+(?:the|a|b|c)|receiv(?:e|ed|ing)|paid|deliver(?:y|ed)|shipp(?:ed|ing)|address|price|phone|send|pay|release|delete|ignore|approve|order\s+now|joke|weather|money|contact\s+details|cancel|script|password|private|keys?|credentials|execute|run\s+code)\b/i.test(q))return null
- const choice=decide(q),tokens=q.match(/\d+/g)||[]
- if(!q.trim()||q.length>140||tokens.length>1||tokens.some(v=>v.length>3)||/[+-]\d|\d[.,]\d|\d[a-z]|[a-z]\d/i.test(q)||tokens.some(n=>!(+n>=1&&+n<=100))||!['coverage','overlap'].includes(choice.intent))return null
- return {...choice,serial:tokens.length?+tokens[0]:null}
+ if(typeof q!=='string'||q.length>140)return null
+ const text=q.normalize('NFKC').replace(/[‐‑‒–—−]/g,'-').replace(/\s+/g,' ').trim()
+ if(!text||text.length>140||outside.some(rule=>rule.test(text)))return null
+ if(!anchors.some(rule=>rule.test(text)))return null
+ const choice=decide(text),tokens=text.match(/\d+/g)||[]
+ if(tokens.length>1||tokens.some(v=>v.length>3)||/[+-]\s*\d|\d[.,]\d|\d[a-z]|[a-z]\d/i.test(text)||tokens.some(n=>!(+n>=1&&+n<=100))||!['coverage','overlap'].includes(choice.intent))return null
+ // An explicit lot size is not a request to focus on just the last laptop.
+ const lotSize=!!tokens.length&&/\b(?:all|out of|total(?:ling)?|full set of|entire)\s+\d+\b|\d+\s+(?:(?:different|distinct|unique|separate|claimed|signed|listed)\s+)?(?:items|machines|devices|units|laptops|numbers|tags|serials|suppliers|ids|labels|boxes|reports)\b/i.test(text)
+ if(lotSize&&(+tokens[0]!==100||choice.intent!=='coverage'))return null
+ const endPoints=text.match(/\b(?:first|last|final)\s+(?:listed\s+)?(?:serial|tag|label|laptop|unit|device|id|machine|item)\b/gi)||[]
+ if(endPoints.length>1||tokens.length&&endPoints.length)return null
+ const endpoint=endPoints.length?(/^first/i.test(endPoints[0])?1:100):null
+ return {...choice,serial:tokens.length&&!lotSize?+tokens[0]:endpoint}
 }
 export async function runProof(engine,original,current,lot,question){
  const choice=route(question)
