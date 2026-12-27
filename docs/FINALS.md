@@ -1,6 +1,17 @@
 # Count Once | One hundred laptops. One changed hands.
 [개발 브랜치](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/work/january) · [공식 심사 기준](https://cognizant-agenticweb.devpost.com/rules) · [접수 시작 직전 공개 규격 후보](https://github.com/cognizant-ai-labs/agentic-web/blob/e4a8727d5c6807233b8976f28494bbdac7bc1c6e/docs/worldwide_agentic_web_mvp_spec.md)
 
+## 구현판 설계 · 2026년 12월 27일
+
+[공개 데모](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/) · [035 재검증](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/receipt.html#v1/PO-1004/move/-1) · [공개 그래프 읽기](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/lens.html) · [배포 소스](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/2b2674b3e85fa0aee89508a245c00d5c93eb0b86)
+
+- **첫 실험**　PO-1004에서 서명 원본과 검토 사본을 두 장의 전표로 보여준다. 035를 A에서 B로 옮겨도 100개가 남는다. 확인이 필요한 공급사는 A와 B다. 다른 주문의 서명 한 장만 섞는 대조군은 B만 다시 확인한다.
+- **검토 순서**　질문이 수량에 관한 것인지, 특정 공급사의 신고에 관한 것인지 브라우저에서 구분한다. 앞쪽 두 도구의 순서가 달라진다. 판단에 사용한 도구와 결과를 직접 열어볼 수 있다. 미확인 서명에 대해서만 확인 요청을 작성하고 발송하지 않는다.
+- **외부 사이트**　명시적으로 허용하면 별도 출처의 고정 예제에서 정책을 읽는다. 합계만 보는 정책은 실물 검사를 권할 수 있지만, 서명 불일치로 인한 보류는 계속된다. 일반 JSON 검사기는 입력받은 외부 코드를 실행하지 않는다.
+- **재검증**　주문과 변경 종류가 담긴 링크를 새 탭에서 열면 다시 계산한다. 내려받은 영수증 파일을 비교할 때 저장된 결론만 바꾸면 결과가 사라진다. 링크가 발신자의 신원이나 발송 시각을 인증하지는 않는다.
+
+합성 자료 전용이다. 실물 수령이나 소유권을 증명하지 않으며 대금 지급 권한이 없다. 아래는 최초 설계와 촬영 계획으로, 실제 구현은 위 내용과 배포 소스를 우선한다.
+
 ## 구매 담당자가 푸는 문제
 노트북 100대의 검사 서류를 받았다. 합계와 일련번호 수가 모두 100이다. 그런데 035의 책임자가 바뀌었다. **어디에 다시 물어볼까?** 심사자는 직접 공급사 경계를 바꾸고, 같은 숫자에서 왜 서로 다른 확인 요청이 나오는지 검증한다. 영문 첫 문장은 “Still 100. Who claims 035 now?” 실제 소유권이나 실물 이전을 뜻하지 않도록 화면에 “Synthetic supplier records”를 붙인다.
 
