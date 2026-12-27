@@ -43,6 +43,14 @@ const anchors=[
  /\bwho(?:m|se)?\b.{0,40}(?:\b(?:ask|report|responsible|supplier|vendor|document|sheet|claim|filed)\b|\d)|\b(?:all|of)\s+100\b/i,
  /\b(?:both|competing|multiple|different)\b.{0,30}\b(?:lists?|vendors?|suppliers?|companies|records?|firms?)\b/i
 ]
+// Only offer fresh, explicit read requests. A choice never re-runs the
+// uncertain wording and we do not silently choose a serial on the caller's behalf.
+export function offerDocumentChecks(q){
+ if(typeof q!=='string'||q.length>140)return false
+ const text=q.normalize('NFKC').replace(/\s+/g,' ').trim()
+ if(!text||text.length>140||/\d/.test(text)||outside.some(rule=>rule.test(text)))return false
+ return /\b(?:claims?|claiming|supplier[s]?|companies|vendor[s]?|ids?|labels?|tag[s]?|lists?|reports?|signature[s]?|serials?|total[s]?|numbers?|coverage|devices?|laptops?|sheets?|individual|quantity|count|boxes|tall(?:y|ies)|gaps?)\b/i.test(text)
+}
 export function route(q){
  if(typeof q!=='string'||q.length>140)return null
  // Normalize evidence nouns before the action guard. Keep commands such as

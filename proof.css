@@ -252,3 +252,8 @@ body[data-same] .arrow{color:#d9e9ff}
 body[data-same] .strip .stable{background:#fff}
 .strip .focusSerial{outline:2px solid #f5f9ff;outline-offset:2px}
 @media(max-width:670px){.strip .focusSerial{outline-width:1px;outline-offset:1px}}
+
+#clarify:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#clarify button{display:block;border:1px solid #8493ae;background:#fbfcff;border-radius:7px;padding:9px 13px;min-height:44px;color:#143a67;cursor:pointer;font-size:15px;font-weight:650}
+#clarify button:hover{background:#e6efff;border-color:#295884}
+#clarify button:focus-visible{outline:3px solid #2255ba;outline-offset:-4px}

@@ -2,7 +2,7 @@ import {remoteFiles,secondReview} from './peer-check.js'
 import {ticket,encode,makeReceipt} from './receipts.js'
 import {reviewCopy} from './summary.js'
 import {Engine} from './runtime/index.js'
-import {runProof,route} from './proof-network.js'
+import {runProof,route,offerDocumentChecks} from './proof-network.js'
 import {variant,verifyOriginal,inspect,countView} from './allocation.js'
 const $=id=>document.getElementById(id)
 const txt=(id,val)=>{$(id).textContent=val}
@@ -13,7 +13,7 @@ const range=d=>d.body.range.map(digits).join('–')
 const engine=new Engine({originUrl:new URL('./',location.href).href})
 let shift=-1,start=0,revision=0,latestRevision=null
 let rows=[],base,copy,mode,latest,other,serial,locked=false,benching=false,available=false
-const buttons=['policy','alternate','again','lot','adjust','restore','detail','query','run','next','secondary','control','compare']
+const buttons=['retryCount','retryClaims','policy','alternate','again','lot','adjust','restore','detail','query','run','next','secondary','control','compare']
 function lock(v){locked=v;for(const item of buttons)$(item).disabled=v||!available||item==='compare'&&benching}
 function setAction(id,text,fn,arrow=false){
  const b=$(id);b.textContent=text;b.hidden=!text;b.onclick=fn
@@ -25,6 +25,8 @@ function cancelPolicy(){
  pendingPolicy=null
 }
 function invalidate(){
+ $('clarify').hidden=true
+ $('query').setAttribute('aria-describedby','questionHint')
  cancelPolicy()
  if($('cross').open)$('cross').close()
  latest=null;latestRevision=null;revision++
@@ -109,6 +111,24 @@ function alternateLabel(){
  const coverage=route($('query').value)?.intent==='coverage'
  txt('alternate',coverage?'Ask who claimed '+digits(serial):'Ask about the count')
 }
+function retryCheck(question){
+ if(locked||!available||$('clarify').hidden||$('ask').hidden)return
+ $('query').value=question
+ alternateLabel()
+ $('run').focus({preventScroll:true})
+ ask()
+}
+on('retryCount',()=>retryCheck('How many unique serials?'))
+on('retryClaims',()=>retryCheck('Which signatures do not match?'))
+$('query').oninput=()=>{
+ if(!$('clarify').hidden){
+  $('clarify').hidden=true
+  $('query').setAttribute('aria-describedby','questionHint')
+  $('questionHint').hidden=$('ask').hidden
+  alternateLabel()
+  txt('note','Ask about the serial count or a supplier claim. No tools have run for this question.')
+ }
+}
 $('query').onchange=alternateLabel
 on('alternate',()=>{
  if(locked)return
@@ -182,7 +202,17 @@ async function ask(){
  const q=$('query').value.trim()
  const returnFocus=['secondary','run','query'].includes(document.activeElement?.id)
  invalidate()
- if(!route(q)){status('question','Question out of scope','Try a supplier or count question.','For example, “Who claimed laptop '+digits(serial)+'?” No tools were run.');return}
+ const picked=route(q)
+ if(!picked&&offerDocumentChecks(q)&&!$('ask').hidden){
+  status('question','Clarification needed','What should I check first?','I could not resolve that wording. No tools ran. Choose a new check for '+base.lot+'.')
+  $('questionHint').hidden=true
+  $('clarify').hidden=false
+  $('query').setAttribute('aria-describedby','note')
+  $('retryCount').focus()
+  $('clarify').scrollIntoView({block:'nearest',behavior:'instant'})
+  return
+ }
+ if(!picked){status('question','Question out of scope','Try a supplier or count question.','For example, “Who claimed laptop '+digits(serial)+'?” No tools were run.');return}
  const requested=revision, snapshot=reviewKey()
  lock(true);table()
  status('pending','In this browser','Checking the reports…','Reviewer → Auditor · No external requests')
