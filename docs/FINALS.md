@@ -3,7 +3,7 @@
 
 ## 구현판 설계 · 2026년 12월 27일
 
-[공개 데모](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/) · [035 재검증](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/receipt.html#v1/PO-1004/move/-1) · [공개 그래프 읽기](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/lens.html) · [배포 소스](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/ac65b394d32d7522bb05d955aae787a0ac6d0907)
+[공개 데모](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/) · [035 재검증](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/receipt.html#v1/PO-1004/move/-1) · [공개 그래프 읽기](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/lens.html) · [배포 소스](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/dee3b7f125530bb4a87dd0134b33ecc5188270b8)
 
 - **첫 실험**　PO-1004에서 서명 원본과 검토 사본을 두 장의 전표로 보여준다. 035를 A에서 B로 옮겨도 100개가 남는다. 확인이 필요한 공급사는 A와 B다. 다른 주문의 서명 한 장만 섞는 대조군은 B만 다시 확인한다.
 - **검토 순서**　질문이 수량에 관한 것인지, 특정 공급사의 신고에 관한 것인지 브라우저에서 구분한다. 앞쪽 두 도구의 순서가 달라진다. 판단에 사용한 도구와 결과를 직접 열어볼 수 있다. 미확인 서명에 대해서만 확인 요청을 작성하고 발송하지 않는다.
@@ -13,6 +13,7 @@
 
 - **서명 검증 환경**　브라우저가 Ed25519 키 가져오기를 지원하지 않을 때에만 함께 배포한 [@noble/ed25519](https://github.com/paulmillr/noble-ed25519)를 사용한다. 고정한 공개키, 서명과 메시지는 같다. 서명이 틀리거나 다른 오류가 발생했을 때는 다른 경로로 재시도하지 않는다.
 - **질문과 명령**　이전 변경에 관한 질문과 공급사를 바꾸라는 명령을 구분한다. 계정 조작이 섞인 요청은 도구 실행 전에 거절한다. 추가로 작성한 40문장 중 첫 검사에서 5개 경로가 기대와 달랐다. 수정 후 일치한 40건은 회귀 시험으로만 남긴다. 실제 사용자의 정확도는 미측정이다.
+- **모호한 질문 복구**　별도로 작성한 합성 문장 48개 중 43개가 첫 시도에 기대한 경로를 택했다. 범위 밖 요청 24개를 모두 막았으나 문서에 관한 정상 질문 5개도 멈췄다. 이 경우 수량과 서명 중 무엇부터 볼지 사용자가 직접 선택한다. 새 질문으로 다시 검증하며 주문과 수정 내용을 유지한다. 세 가지 화면 크기에서 각 5건의 복구를 자동 확인했다. 이 결과는 첫 시도 성공률에 더하지 않았다.
 
 합성 자료 전용이다. 실물 수령이나 소유권을 증명하지 않으며 대금 지급 권한이 없다. 아래는 최초 설계와 촬영 계획으로, 실제 구현은 위 내용과 배포 소스를 우선한다.
 
