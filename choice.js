@@ -17,6 +17,10 @@ extra.overlap.push('is there disagreement across vendors','name the owner of thi
  'find the supplier for the disputed claim','what company took the original tag','which company claimed this laptop')
 extra.unknown.push('is this company reputable','contact our accounting team','schedule an inspection',
  'book an appointment','which room are we in','what is the condition of the equipment')
+extra.coverage.push('unclaimed labels on the list','any devices still unclaimed','which numbers have no claimant')
+extra.overlap.push('compare the signed original with the copy','compare these versions of a report',
+ 'original document versus the working copy','whose list shows this machine after revision',
+ 'find the vendor who needs to provide a new signature')
 const labels=Object.keys(extra),weights=labels.map(()=>new Map())
 function features(s){
  const f=new Map()

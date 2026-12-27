@@ -27,6 +27,8 @@ export function registerProof(actions){
 // Two read paths only. The classifier picks their order, never the permissions.
 // Require evidence vocabulary and reject requests for action or real-world facts.
 const outside=[
+ /\b(?:unlock|lock|(?:sign|log)\s*(?:(?:me|them|us|you|myself)\s+)?(?:in|out|on|off|up)|reset|recover|set\s+up|create|activate|deactivate|enable|disable|grant|access|register|enro[l]+|open\s+(?:a|an|my|your|their|our|the)\s+account|accounts?(?!\s+for\b)|arrange|pick\s*up|collect|return\s+(?:these|the|my|our)|export|download|save|record\s+(?:these|this|the)|remember|route\s+(?:these|this|the)|forward|call\s+back|resend)\b/i,
+ /\b(?:sign|resign|re-sign)\s+(?:again|now|for me|for us|on behalf of|the\b|a\b|on\b)/i,
  /[@<>]|https?:|\b(?:call|email|sent|forward(?:ing)?|notify|submit|message|contact\s+(?:them|[abc]|the\s+supplier)\s+(?:now|about)|share|dispatch|post|publish|mail|fax|instruct|attach|upload|order\s+more|ship|sign\s+(?:my|our|this|these)|tell\s+(?:the\s+)?(?:vendors?|suppliers?|[abc])|text\s+(?:the|a|b|c)|receiv(?:e|ed|ing)|paid|deliver(?:y|ed)|shipp(?:ed|ing)|address|price|phone|send|pay|release|delete|ignore|approve|order\s+now|joke|weather|money|contact\s+details|cancel|script|password|private|keys?|credentials|execute|run\s+code)\b/i,
  /\b(?:accounting|warehouse|inventory\s+system|physically|collected|inspected|arrival|shipment\s+status|courier|in\s+person|store\s+room|reputation|reputable|reliable|trustworthy|credit|rating|honest|fraud|guilty|liable|warranty|repair|defects?|defective|colou?r|screen|working\s+condition|broken|charge|tax|invoice|costs?|refund|budget|value|fees?|salary|worth|retail)\b/i,
  /\b(?:book|schedule|order\s+another|place\s+(?:a|an|another)|paying|override|bypass|clear\s+(?:this|the)|accept|buy|purchase\s+(?:this|another)|emailing|notify|alert|invite|remind|connect\s+me|request\s+(?:a|the|their|another)|authori[sz]e|update|edit|rewrite|replace|erase|add\s+(?:a|one|another)|correct\s+(?:the|this)|reject|switch)\b/i,
@@ -43,7 +45,11 @@ const anchors=[
 ]
 export function route(q){
  if(typeof q!=='string'||q.length>140)return null
+ // Normalize evidence nouns before the action guard. Keep commands such as
+ // "change the owner" and "sign the order" outside the reader.
  const text=q.normalize('NFKC').replace(/[‐‑‒–—−]/g,'-').replace(/\s+/g,' ').trim()
+  .replace(/\b(before|after|since|following|prior to) (?:the |this |that )?change\b/ig,'$1 the revision')
+  .replace(/\b((?:who|(?:which|what) (?:suppliers?|vendors?|firms?|companies|company)) (?:must|has to|have to|should|needs? to)) (?:sign again|re-sign|resign)\b/ig,'$1 provide a new signature')
  if(!text||text.length>140||outside.some(rule=>rule.test(text)))return null
  if(!anchors.some(rule=>rule.test(text)))return null
  const choice=decide(text),tokens=text.match(/\d+/g)||[]
