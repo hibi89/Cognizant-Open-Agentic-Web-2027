@@ -69,21 +69,36 @@ function table(){
 }
 function update(){
  const slot=(data,n)=>data.docs.find(d=>d.body.range[0]<=n&&n<=d.body.range[1]).body.issuer
- const current=slot(copy,serial),id=digits(serial)
- const foreign=mode==='foreign'
+ // Follow the question without changing which boundary was edited.
+ const focus=latest?.focus
+ const spot=focus?.serial??serial
+ const original=slot(base,spot),current=slot(copy,spot),id=digits(spot)
+ const foreign=mode==='foreign'&&!focus
+ const same=!!focus&&original===current
+ document.body.toggleAttribute('data-same',same)
  txt('qhead',foreign?'Which order did B sign':'Who claimed laptop ')
  txt('serial',foreign?'':id)
- txt('old',foreign?'B':slot(base,serial));txt('now',foreign?'B':current)
+ txt('old',foreign?'B':original);txt('now',foreign?'B':current)
  document.querySelectorAll('.tagline').forEach((n,i)=>n.textContent=(foreign?['Expected order','Signature from']:['Signed original','Working copy'])[i])
  document.querySelectorAll('.no').forEach((n,i)=>n.textContent=foreign?(i?other.lot:base.lot):'№ '+id)
  txt('case',base.lot+'　/　'+(mode==='original'?'Original':mode==='move'?'Edit 01':'Edit 02'))
  const t=countView(copy)
  txt('distinct',t.distinct);txt('missing',t.missing);txt('duplicates',t.duplicate)
  const strip=$('strip');strip.replaceChildren()
- for(let n=serial-4;n<=serial+4;n++){
-  const m=add(strip,'span',digits(n),!foreign&&slot(copy,n)!==slot(base,n)||!foreign&&n===serial?'mark':'');add(m,'em',slot(copy,n))
+ const first=Math.max(1,Math.min(92,spot-4))
+ strip.dataset.edge=spot===1?'first':spot===100?'last':'middle'
+ for(let n=first;n<first+9;n++){
+  const edited=slot(copy,n)!==slot(base,n)
+  const m=add(strip,'span',digits(n),!foreign&&(edited||n===spot)?'mark':'')
+  if(focus&&n===spot&&(same||Math.abs(shift)>1))m.classList.add('focusSerial')
+  if(same&&n===spot)m.classList.add('stable')
+  add(m,'em',slot(copy,n))
  }
- txt('story',mode==='original'?'Both copies list '+id+' under supplier A.':mode==='move'?(Math.abs(shift)===1?'Only '+id:Math.abs(shift)+' laptops')+' moved from '+(shift<0?'A to B':'B to A')+'. The signatures stayed the same.':'Ranges restored. B’s signature comes from '+other.lot+'.')
+ const oldID=digits(serial)
+ const moveNote=(Math.abs(shift)===1?'Only '+oldID:Math.abs(shift)+' laptops')+' moved from '+(shift<0?'A to B':'B to A')+'. The signatures stayed the same.'
+ const sameNote=mode==='move'?id+' stays with '+current+'. '+Math.abs(shift)+(Math.abs(shift)===1?' other laptop moved.':' other laptops moved.'):
+  id+' stays with '+current+'. B’s signature belongs to '+other.lot+'.'
+ txt('story',mode==='original'?'Both copies list '+id+' under supplier '+original+'.':same?sameNote:mode==='move'?moveNote:'Ranges restored. B’s signature comes from '+other.lot+'.')
  table()
 }
 function renew(){
@@ -176,7 +191,7 @@ async function ask(){
   if(requested!==revision||$('lot').value!==snapshot.lot||encode(reviewKey())!==encode(snapshot)||result.report.lot!==snapshot.lot)throw Error('Case changed')
   latest=result;latestRevision=requested
   const {report:r,focus:f}=latest
-  table();$('ask').hidden=true
+  update();$('ask').hidden=true
   const answer=f?'Serial '+digits(f.serial)+' · '+f.original.join(' + ')+' on the original → '+f.copy.join(' + ')+' on the copy':
    latest.choice.intent==='coverage'?r.count.distinct+' distinct · '+r.count.missing+' missing · '+r.count.duplicate+' duplicated':
     r.changed.length===0?'No serial changed suppliers.':r.changed.length+' reassigned · '+r.changed[0].before.join(' + ')+' → '+r.changed[0].submitted.join(' + ')
