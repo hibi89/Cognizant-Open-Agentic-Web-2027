@@ -21,6 +21,17 @@ extra.coverage.push('unclaimed labels on the list','any devices still unclaimed'
 extra.overlap.push('compare the signed original with the copy','compare these versions of a report',
  'original document versus the working copy','whose list shows this machine after revision',
  'find the vendor who needs to provide a new signature')
+// A missing claimant means a gap. Multiple claimants for one serial
+// means a different check, even when both questions say "numbers".
+export function competingClaim(text){
+ const q=text.normalize('NFKC').toLowerCase().replace(/\s+/g,' ')
+ return /\b(?:two|both|several|multiple|competing|different|more than one) (?:of the |different )?(?:claimants?|owners?|claims?)\b/.test(q)
+  || /\b(?:two|both|multiple|several) (?:suppliers|companies|vendors|firms|sheets|lists|reports)\b.{0,34}\b(?:same|share|claim|claimed|list|listed)\b/.test(q)
+  || /\b(?:serials?|tags?|labels?|items?|numbers?|ids?|laptops?)\b.{0,28}\b(?:on|in|by|across) (?:two|both|multiple) (?:suppliers|companies|vendors|sheets|lists|reports)\b/.test(q)
+  || /\b(?:claim(?:ed)?|listed|assigned|appear(?:s|ed|ing)?) (?:twice|more than once)\b|\b(?:duplicate|duplicated|overlapping|repeated) (?:serials?|claims?|numbers?|ids?|labels?)\b/.test(q)
+}
+extra.overlap.push('find the labels listed twice','find competing owners for a device',
+ 'did multiple suppliers claim the same laptop','are any identifiers on both reports')
 const labels=Object.keys(extra),weights=labels.map(()=>new Map())
 function features(s){
  const f=new Map()
@@ -38,6 +49,7 @@ function features(s){
  if(/\b(supplier|vendor|compan)(ies|s|y)?\b/.test(words)&&/\b(differs?|differences?|mismatch|changed|disagree(ment)?|respond|compare)\b/.test(words))add('intent:claim',3)
  else if(/\b(who(se)?|signed|owners?|ownership|disagreement|signatures?|supplier|vendor|company|verify|mismatch|recheck|dispute|claim(?:s|ants?|ed)?)\b/.test(words)&&!/(how many|absence|missing|entire|every|cover|total)/.test(words))
   add('intent:claim',1.1)
+ if(competingClaim(words))add('intent:multiple-claims',5)
  const norm=Math.hypot(...f.values())||1
  return Array.from(f,([w,v])=>[w,v/norm])
 }

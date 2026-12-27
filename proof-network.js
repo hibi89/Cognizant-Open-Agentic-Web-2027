@@ -1,5 +1,5 @@
 import {router} from './router.js'
-import {decide} from './choice.js'
+import {decide,competingClaim} from './choice.js'
 import {inspect,countView,draftFor} from './allocation.js'
 const names={
  compare_reports:'Check all three signatures against the pinned issuers and compare assignments with the original report.',
@@ -38,6 +38,7 @@ const outside=[
 // An object name by itself is not a question about a signed claim.
 // Ground either the relationship, the comparison, or the quantity.
 const anchors=[
+ /\b(?:appears?|appeared|listed) more than once\b/i,
  /\b(?:claims?|claiming|claimed|claimants?|owner(?:s|ship)?|owns?|had|responsible|responsibility|trace|took|lists?|listed|assigne[de]s?|assignments?|signers?|signed|signatures?|verif(?:y|ies|ied|ication)|correction|competing|difference|differs?|compare|changed|disagree(?:ment)?|respond|conflicts?|disputed?|mismatch(?:es)?|overlaps?|duplicates?|duplicated|repeats?|repeated|twice|matching|match|intersect|unclaimed)\b/i,
  /\b(?:how many|tally|cover(?:s|ed|age)?|count(?:s|ed)?|account(?:ed)? for|short|left out|omissions?|omitted|skips?|skipped|omit|unique|missing|distinct|unused|uncovered|total|qty|quantity|shortages?|shortfall|gaps?|holes?|unassigned|at least once|add up|included|absent|present|accounted|complete|entire (?:list|set|range)|full (?:list|set|range)|all serials|represented|every|each|go unused)\b/i,
  /\bwho(?:m|se)?\b.{0,40}(?:\b(?:ask|report|responsible|supplier|vendor|document|sheet|claim|filed)\b|\d)|\b(?:all|of)\s+100\b/i,
@@ -69,6 +70,17 @@ export function route(q){
  if(endPoints.length>1||tokens.length&&endPoints.length)return null
  const endpoint=endPoints.length?(/^first/i.test(endPoints[0])?1:100):null
  return {...choice,serial:tokens.length&&!lotSize?+tokens[0]:endpoint}
+}
+// Only describe counts after both read tools have finished. An edit
+// between two versions is not a duplicate within one of them.
+export function duplicateReply({question,focus,report}){
+ if(focus||!competingClaim(question))return null
+ const {duplicate}=report.count,n=report.changed.length
+ if(!Number.isInteger(duplicate)||duplicate<0)throw Error('Missing count')
+ const here=duplicate===0?'No serial appears twice in this copy.':
+  duplicate===1?'One serial appears more than once in this copy.':duplicate+' serials appear more than once in this copy.'
+ return here+' '+(n===0?'Assignments stayed the same.':n===1?
+  String(report.changed[0].serial).padStart(3,'0')+' changed suppliers.':n+' serials changed suppliers.')
 }
 export async function runProof(engine,original,current,lot,question){
  const choice=route(question)

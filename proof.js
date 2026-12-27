@@ -2,7 +2,7 @@ import {remoteFiles,secondReview} from './peer-check.js'
 import {ticket,encode,makeReceipt} from './receipts.js'
 import {reviewCopy} from './summary.js'
 import {Engine} from './runtime/index.js'
-import {runProof,route,offerDocumentChecks} from './proof-network.js'
+import {runProof,route,offerDocumentChecks,duplicateReply} from './proof-network.js'
 import {variant,verifyOriginal,inspect,countView} from './allocation.js'
 const $=id=>document.getElementById(id)
 const txt=(id,val)=>{$(id).textContent=val}
@@ -225,7 +225,7 @@ async function ask(){
   const answer=f?'Serial '+digits(f.serial)+' · '+f.original.join(' + ')+' on the original → '+f.copy.join(' + ')+' on the copy':
    latest.choice.intent==='coverage'?r.count.distinct+' distinct · '+r.count.missing+' missing · '+r.count.duplicate+' duplicated':
     r.changed.length===0?'No serial changed suppliers.':r.changed.length+' reassigned · '+r.changed[0].before.join(' + ')+' → '+r.changed[0].submitted.join(' + ')
-  txt('direct',answer);$('direct').hidden=false
+  txt('direct',duplicateReply(latest)??answer);$('direct').hidden=false
   const wording=reviewCopy(r,latest.draft)
   if(wording.hold){
    status('hold','03　 /　 Review on hold',wording.title,wording.note)
