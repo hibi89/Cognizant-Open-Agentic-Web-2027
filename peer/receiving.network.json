@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "description": "Receiving review policy. No remote execution, payment, writing or personal data."
+  },
+  "llm_config": {
+    "model_name": "count-once-local"
+  },
+  "max_steps": 2,
+  "tools": [
+    {
+      "name": "receiving",
+      "function": {
+        "description": "Read missing and repeated serial counts. Return the appropriate receiving action.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "JSON with missing and duplicates numbers only"
+            }
+          },
+          "required": [
+            "request"
+          ]
+        }
+      },
+      "instructions": "If both counts are positive, request missing serials and a corrected allocation. If only duplicates remain, request a corrected allocation. If only missing units remain, request serials. Otherwise ask for human inspection. Never release stock. Only return one of BOTH, REALLOCATE, LOCATE, INSPECT.",
+      "tools": []
+    }
+  ]
+}

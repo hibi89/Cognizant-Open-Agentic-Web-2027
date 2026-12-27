@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "order_review"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

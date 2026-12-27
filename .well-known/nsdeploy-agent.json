@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "order_review",
+  "front_man": "reviewer",
+  "available": false,
+  "reason": "Browser demonstration only. No public MCP endpoint."
+}

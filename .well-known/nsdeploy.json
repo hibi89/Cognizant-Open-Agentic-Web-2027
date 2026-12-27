@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "order_review",
+      "front_man": "reviewer",
+      "aliases": [
+        "order_review",
+        "reviewer"
+      ],
+      "url": "order_review"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

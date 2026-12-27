@@ -1,0 +1,170 @@
+{
+  "keys": {
+    "A": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "M5rS79hE5XLouHqjpNhdt9qMWmu_2QBfa1QK25dK2hI"
+    },
+    "B": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "zMBr9JY8_2zQBvlMhFvniB2a8rLafzVzSBM9jYK85BM"
+    },
+    "C": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "eiSb3GZHG3Iek-W1PKGpQW8x9ag2I6IpiGZMyWsuVcA"
+    }
+  },
+  "cases": [
+    [
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "A",
+          "revision": 1,
+          "range": [
+            1,
+            60
+          ]
+        },
+        "signature": "THuEakTWtcRhQNUmyN/cM9yo4deSwqRLjfLplMa4Wt75Xd8vASqOAs/OR/ai0gg+UauYUfGAePvmpxVkykMOAA=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "B",
+          "revision": 1,
+          "range": [
+            37,
+            76
+          ]
+        },
+        "signature": "YkSgf07jWOEwd1savGyflH9obNpKB81QFHdA1XI7SfVT2hY9FvAFuEr96tMKPfSD3OODOsgJFscEHEAR3vNnBg=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "C",
+          "revision": 1,
+          "range": null
+        },
+        "signature": "+BZLFpdzvvQD/DGUR2+mCvYNQopFiqDQlYTfKVhMQ7dcNPAbSiZc1mCuGIismNjyPxreLbbgoB5dsFnu00fGCQ=="
+      }
+    ],
+    [
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "A",
+          "revision": 2,
+          "range": [
+            1,
+            60
+          ]
+        },
+        "signature": "2QHRSqFH2vsC2FVUt95w4PifqSFjMotFNWsJgFw64ccxRg+fXwNVFBHJc9D8tlV1WhIE5wFK11Z/Q/LPEFH2Aw=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "B",
+          "revision": 2,
+          "range": [
+            37,
+            76
+          ]
+        },
+        "signature": "olimxJtM7EMXeJlphU1cn1LskhIoh0AtgUmWjzmU9p74TpHsxVQVvHW1grAL+TZ4ZFv8z1WXG5kE6g4EcxeJDA=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "C",
+          "revision": 2,
+          "range": [
+            73,
+            96
+          ]
+        },
+        "signature": "SefvO5is7y7vJQXjj6grCDK+0lT9/ftxXTuzTOXOK2b8Z0GlfCUVlZraxBLzKx1QKyCc9GKd925pbwKr3TtzDA=="
+      }
+    ],
+    [
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "A",
+          "revision": 3,
+          "range": [
+            1,
+            60
+          ]
+        },
+        "signature": "kwlHOEbQAK/XhDxb3k0n7ACpGKVOWR7/qf1zaPIFabQf4YXKvTZofR/zBlLsuTv2u1qgc5zH/sSMLlPdCEE9BQ=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "B",
+          "revision": 3,
+          "range": [
+            37,
+            76
+          ]
+        },
+        "signature": "L7YseQztuT8beEY6uy9Ue8w64XPhbXKc2Ww6OKL2X1fn5bcfABqT23iliTQTq953W9bCg1i5zAdisyiKtNK2AA=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "C",
+          "revision": 3,
+          "range": [
+            77,
+            100
+          ]
+        },
+        "signature": "OfRLTTjhrhzYtU6QrkqBvSGOvT306Wkiah1fKABcui3wlhwX4gHmOCU3ibiK8Zgkh32n9yyYRUwmuE2pLixtBA=="
+      }
+    ],
+    [
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "A",
+          "revision": 4,
+          "range": [
+            1,
+            60
+          ]
+        },
+        "signature": "rjYVC+FmaY/YDunreK8dIOiO0QD8PF0mXnBhYmUt86sSfbc2TeqPDWRHReq+VDY+rNNP0hSKPd+f84mrGE9iBg=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "B",
+          "revision": 4,
+          "range": [
+            61,
+            76
+          ]
+        },
+        "signature": "jQIiOFJpY/ZoaDYOtKq2lyp/ljMhXHHRE8Pj0Zo4MWN0oFz35FEqBPmeQbupAOgfjklv4mhz2oMdrtoiB+3CDg=="
+      },
+      {
+        "body": {
+          "lot": "08",
+          "issuer": "C",
+          "revision": 4,
+          "range": [
+            77,
+            100
+          ]
+        },
+        "signature": "dTXZZEPkdSpyGXKxsAGybyFIIfPExbJNjmsRHYWy2effmpO1GpmUoGF9lNxH9D/F41ozqZaVaYcLcJvCUrFjDQ=="
+      }
+    ]
+  ]
+}

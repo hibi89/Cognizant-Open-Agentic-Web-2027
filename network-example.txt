@@ -1,0 +1,23 @@
+Count Once | Read two JSON documents from a browser
+Apache-2.0 · Serve over HTTPS. No keys, accounts, servers or additional libraries required.
+
+Copy network-check.js and its license into your project. Run this in a module after the
+user supplies a public site directory and a network name. Replace the confirm dialogs
+with accessible consent UI as appropriate. Show untrusted output using textContent.
+
+import {manifestRequest,definitionRequest,readPublic,describeNetwork} from './network-check.js'
+async function check(folder,name){
+  const list = manifestRequest(folder,name)
+  const first = await readPublic(list,window.confirm(list.purpose+'\n'+list.url))
+  const graph = definitionRequest(list,first.data)
+  const second = await readPublic(graph,window.confirm(graph.purpose+'\n'+graph.url))
+  return describeNetwork(graph,second.data)
+}
+
+This is a read-only JSON inspector, not a host for imported code. It only enumerates
+basic names, tools and call edges. The Count Once page additionally validates references
+and front agent using the bundled runtime. There is no automatic redirect, proxy,
+fallback selection, inference call or support for non-JSON HOCON in the helper.
+A same-origin read alone cannot demonstrate cross-origin accessibility.
+Use another browser origin to check CORS. Handle failures without assuming a pass.
+The separately authorized receiving-policy exercise is specific to the demo site.

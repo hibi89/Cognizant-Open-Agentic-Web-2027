@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Count Once · Second review</title>
+<link rel="stylesheet" href="proof.css"><link rel="stylesheet" href="desk.css"></head>
+<body><a class="skip" href="#checks">Skip to receipt</a>
+<header><nav><a class="brand" href="proof.html"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 20H7V7h13v3M22 12h3v13H12v-3M11.8 13v6m4.1-7v8m4.2-7v6" stroke="white" stroke-width="2.1"/></svg>Count Once</a><a class="return" href="proof.html">← Supplier check</a></nav></header>
+<main id="checks" tabindex="-1" class="subpage">
+<div class="kicker">RECEIVING　 /　 SECOND REVIEW</div><h1>Can you reproduce <em>the result?</em></h1>
+<p class="lede">Start from signed sample reports. Rebuild the edit in this browser and decide which suppliers need to respond.</p>
+<div class="columns">
+ <section class="controls"><h2>Choose a case</h2>
+ <p>No account or upload. The file stays in this browser.</p>
+ <label class="file" for="file">Open a saved receipt <span aria-hidden="true">↑ JSON</span><input id="file" type="file" accept=".json,application/json"></label>
+ <div class="or">OR TRY A SAMPLE</div>
+ <a class="sample" href="#v1/PO-1004/move/-1">Move laptop 035 <span>A → B</span></a>
+ <a class="sample" href="#v1/PO-1004/foreign/0">Swap a signature <span>B only</span></a>
+ <a class="sample" href="#v1/PO-1004/original/0">Restore the original <span>3 of 3</span></a>
+ <p class="fine">This review compares the documents, decision and unsent drafts. Timing, tool history and authorship are outside the check.</p>
+ </section>
+ <section class="review slimFirst" id="review" data-status="idle">
+ <div class="rim"><span id="kind">SYNTHETIC DATA</span><span id="lot"></span></div>
+ <div role="status" aria-atomic="true">
+ <h2 id="title">Ready to recheck</h2><p id="info">Choose a sample or the JSON file from “Save receipt”.</p>
+ </div>
+ <div hidden id="receipt">
+  <div class="tiles"><div><b id="quantity"></b>Unique serials</div><div><b id="changed"></b>Moved</div><div><b id="fails"></b>Failed checks</div></div>
+  <div id="reports"></div><div id="decision"></div>
+  <div id="share"><button class="light" type="button" id="copy">Copy this case link</button><button id="print" type="button">Print</button></div>
+  <p id="shared" aria-live="polite" class="small">The link carries only an order ID and the edit. A reader runs the check again.</p>
+ </div>
+ </section>
+</div>
+<footer><span>Synthetic data · Reports cannot prove physical receipt or authorize payment.</span><a href="lens.html">Check an agent network ↗</a></footer>
+</main><script type="module" src="receipt.js"></script></body></html>

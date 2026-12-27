@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Count Once · Network check</title>
+<link rel="stylesheet" href="proof.css"><link rel="stylesheet" href="desk.css"></head>
+<body><a class="skip" href="#checks">Skip to network check</a>
+<header><nav><a class="brand" href="proof.html"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 20H7V7h13v3M22 12h3v13H12v-3M11.8 13v6m4.1-7v8m4.2-7v6" stroke="white" stroke-width="2.1"/></svg>Count Once</a><a class="return" href="proof.html">← Supplier check</a></nav></header>
+<main id="checks" tabindex="-1" class="subpage">
+<div class="kicker">FOR BUILDERS　 /　 OPEN AGENTIC WEB</div><h1>Can a browser <em>read your network?</em></h1>
+<p class="lede">Check a public agent site before you connect it. Inspect two JSON files, one request at a time. No remote code runs.</p>
+<div class="columns">
+ <section class="controls"><h2>Find a network</h2>
+ <label for="base">Public site folder</label><input id="base" type="url" spellcheck="false" maxlength="1199" autocomplete="off">
+ <label for="network">Exact network name</label><input id="network" type="text" spellcheck="false" maxlength="96" autocomplete="off" value="order_review">
+ <div class="grant"><button type="button" class="quiet" id="here">Use this site</button><button type="button" class="quiet" id="other">Try the second origin</button></div>
+ <div class="preview">
+ <p><strong id="purpose"></strong><br><span id="destination"></span></p>
+ <p class="fine">The destination sees a browser request and your network address. No credentials or order data are sent. Redirects stop the check.</p>
+ <div class="grant"><button id="allow" type="button">Read manifest</button><button id="deny" type="button">Decline</button></div>
+ </div>
+ </section>
+ <section class="review" id="review" data-status="idle" aria-live="polite" aria-atomic="true">
+ <div class="rim"><span>NETWORK CHECK</span><span id="step">0 / 2</span></div>
+ <h2 id="title">No files requested.</h2><p id="status">Start with the manifest. Check the definition address before allowing the second request.</p>
+ <div class="results"><ul id="output"></ul></div>
+ </section>
+</div>
+<section class="extras">
+ <h2>Run a policy from another site</h2>
+ <p>A separate exercise uses one pinned, read-only receiving policy. Our browser runtime loads the exact <strong>receiving_policy</strong> agent from <strong>https://raw.githubusercontent.com</strong> after you approve the three public file reads below. The policy runs here on two sample counts. It receives no private context, keys or transcripts.</p>
+ <details><summary>See the three public files and permissions</summary><ul id="files"></ul><p>Allow once covers only the three named paths at the displayed origin for this run. No other visit is remembered.</p></details>
+ <div class="policyCounts"><label>Missing <input id="missing" type="number" min="0" max="100" step="1" value="24"></label><label>Duplicated <input id="duplicate" type="number" min="0" max="100" step="1" value="24"></label></div>
+ <div class="controls grant"><button id="remote" type="button">Allow 3 reads &amp; run once</button><button id="decline" type="button">Decline</button></div>
+ <p id="opinion" role="status">No policy loaded. The case above is separate from this sample.</p>
+</section>
+<section class="extras"><h2>Try the guardrails</h2>
+ <p>Ask the local runtime to stop an invalid network, a cycle, a denied origin, a missing permission and an extra agent call.</p>
+ <div class="controls"><button id="guards" type="button">Run five local checks</button></div><p id="guardReport" role="status"></p>
+</section>
+<section class="extras"><h2>Use this in another project</h2>
+ <p>The standalone helper uses standard browser APIs. It supports resolved JSON up to 512 KiB, one exact name, a manifest and a definition. This page also runs the bundled graph validator. A readable network does not prove that its tools are available or safe.</p>
+ <div class="row"><a href="network-check.js" download>Download the helper ↓</a><a href="agent-manifest.json">Manifest</a><a href="order_review.network.json">Network JSON</a><a href="runtime/index.js">Browser runtime</a><a href="network-example.txt">Integration example</a><a href="LICENSE">Apache 2.0</a></div>
+</section>
+<footer><span>Local checks · No external inference service</span><a href="proof.html">Return to the order →</a></footer>
+</main><script type="module" src="lens.js"></script></body></html>
