@@ -1,6 +1,14 @@
 # Count Once | One hundred laptops. One changed hands.
 [개발 브랜치](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/work/january) · [공식 심사 기준](https://cognizant-agenticweb.devpost.com/rules) · [접수 시작 직전 공개 규격 후보](https://github.com/cognizant-ai-labs/agentic-web/blob/e4a8727d5c6807233b8976f28494bbdac7bc1c6e/docs/worldwide_agentic_web_mvp_spec.md)
 
+## 2026년 12월 28일 진행 상황 · 우선 마무리
+
+[Second Count](https://github.com/hibi89/Twilio-Voice-AI-Hackathon-2027/blob/work/january/docs/FINALS.md)의 크레딧 지급을 기다리는 동안 Count Once를 먼저 마무리한다. 두 작품은 독립적으로 실행하고 제출한다.
+
+- [공개 시연 사이트](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/)와 내부 시사본을 준비했다. 처음 쓰는 사람이 도움 없이 필요한 공급사만 고르는지 확인하고 실제 기기에서 다시 점검한다.
+- 출품자 설명과 브라우저 시연을 포함한 영문 영상을 2분 미만으로 편집한다. 공개 YouTube 링크와 스크린샷을 확인한 뒤 제출한다.
+- **제출 마감은 2027년 1월 12일 01시(한국 시간)**이다. [공식 규정](https://cognizant-agenticweb.devpost.com/rules)에 따라 심사 종료인 1월 19일 10시까지 로그인 없이 사이트를 사용할 수 있게 유지한다. 아직 최종 제출 전이다.
+
 ## 구현판 설계 · 2026년 12월 27일
 
 [공개 데모](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/) · [035 재검증](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/receipt.html#v1/PO-1004/move/-1) · [공개 그래프 읽기](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/lens.html) · [배포 소스](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/141821f7e2bb65a9f8d1c1dcc42066bd05a6ad1e)
