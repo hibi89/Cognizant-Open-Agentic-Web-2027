@@ -1,4 +1,5 @@
 // Signed reports are fixtures. Only the application chooses the synthetic trust profile.
+import {verifyIssuer} from './verify-issuer.js'
 import {trusted} from './trust.js'
 import {verifySeries} from './audit.js'
 import {sheet} from './work.js'
@@ -54,8 +55,7 @@ export async function inspect(original,current,lot){
  const old=states(base),now=states(r)
  const changed=old.flatMap((s,i)=>same(s,now[i])?[]:[{serial:i+1,before:s,submitted:now[i]}])
  const rows=await Promise.all(r.docs.map(async(d,i)=>{
-  const key=await crypto.subtle.importKey('jwk',trusted[ids[i]],'Ed25519',false,['verify'])
-  const valid=await crypto.subtle.verify('Ed25519',key,Uint8Array.from(atob(d.signature),c=>c.charCodeAt(0)),enc.encode(JSON.stringify(d.body)))
+  const valid=await verifyIssuer(trusted[ids[i]],Uint8Array.from(atob(d.signature),c=>c.charCodeAt(0)),enc.encode(JSON.stringify(d.body)))
   const previous=base.docs[i]
   return {issuer:ids[i],before:previous.body.range,submitted:d.body.range,bodyEqual:same(previous.body,d.body),signatureEqual:previous.signature===d.signature,valid}
  }))

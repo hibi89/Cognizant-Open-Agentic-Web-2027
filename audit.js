@@ -1,4 +1,5 @@
 // Trust the demo issuers shipped in the application, not keys supplied by a report.
+import {verifyIssuer} from './verify-issuer.js'
 const issuers={"A":{"kty":"OKP","crv":"Ed25519","x":"M5rS79hE5XLouHqjpNhdt9qMWmu_2QBfa1QK25dK2hI"},"B":{"kty":"OKP","crv":"Ed25519","x":"zMBr9JY8_2zQBvlMhFvniB2a8rLafzVzSBM9jYK85BM"},"C":{"kty":"OKP","crv":"Ed25519","x":"eiSb3GZHG3Iek-W1PKGpQW8x9ag2I6IpiGZMyWsuVcA"}}
 let saved
 export function publish(state){saved=state}
@@ -34,8 +35,7 @@ export async function verifySeries(bundle,n,profile){
   const owner='ABC'[i]
   const key=bundle.keys[owner],trusted=issuers[owner]
   if(Object.keys(key).length!==3||Object.keys(trusted).some(k=>key[k]!==trusted[k]))throw Error('Issuer mismatch')
-  const pk=await crypto.subtle.importKey('jwk',trusted,'Ed25519',false,['verify'])
-  const valid=await crypto.subtle.verify('Ed25519',pk,Uint8Array.from(atob(doc.signature),c=>c.charCodeAt(0)),new TextEncoder().encode(JSON.stringify(doc.body)))
+  const valid=await verifyIssuer(trusted,Uint8Array.from(atob(doc.signature),c=>c.charCodeAt(0)),new TextEncoder().encode(JSON.stringify(doc.body)))
   const {issuer,revision,range,lot}=doc.body
   if(!valid||issuer!==owner||revision!==n+1||lot!==expected||range!==null&&(!Array.isArray(range)||!range.every(Number.isInteger)||range.length!==2||range[0]<first||range[1]>=first+size||range[0]>range[1]))throw Error('Evidence mismatch')
   claims.push(doc.body)
